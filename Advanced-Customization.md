@@ -37,7 +37,13 @@ Instead of using the compiled, full library, we want to import specific baseline
 ```
 @import "settings";
 @import "node_modules/fundamental-ui/scss/core";
+@import "node_modules/fundamental-ui/scss/helpers";
 ```
+
+> Note: Helpers is optional here but when used classes will be output specific to your customizations. Like `.fd-has-color-action` and `.fd-has-font-family-header` will use your colors and fonts respectively.
+
+
+
 
 
 
