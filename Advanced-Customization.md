@@ -92,7 +92,7 @@ With the above setup, you can access your custom variables and properties in com
 
 **`src/app/app.component.scss`**
 ```
-@import '../../../scss/settings.scss';
+@import '../../scss/settings.scss';
 @import "node_modules/fundamental-ui/scss/core/functions";
 @import "node_modules/fundamental-ui/scss/core/mixins";
 
