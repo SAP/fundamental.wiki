@@ -42,11 +42,66 @@ Instead of using the compiled, full library, we want to import specific baseline
 
 > Note: Helpers is optional here but when used classes will be output specific to your customizations. Like `.fd-has-color-action` and `.fd-has-font-family-header` will use your colors and fonts respectively.
 
-
-
-
-
-
-
-
 ## Theme
+
+Now we're ready to customize the theme parameters. Any variables in the default [`_settings.scss`](https://github.com/SAP/fundamental/blob/master/scss/core/_settings.scss) can be redefined as can component specific variables.
+
+In **your** custom `_settings.scss` file, import the default library settings (with function and mixin utilities) and reserve space for maps and variables. _The `functions` and `mixins` are not required but will be needed if your variables need them._
+
+**`scss/_settings.scss`**
+```
+//custom maps go here
+
+@import "node_modules/fundamental-ui/scss/core/functions";
+@import "node_modules/fundamental-ui/scss/core/mixins";
+@import "node_modules/fundamental-ui/scss/core/settings";
+
+//variables go here
+```
+
+Start with the maps. If you want to change the fonts or any other map, make your changes and include them before the `@import`s. 
+
+Next, modify any variable needed ... or add your own.
+
+```
+//custom maps go here
+@import url("//fonts.googleapis.com/css?family=Roboto:400,500,700");
+@import url("//fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,700");
+
+$fd-fonts: (
+    body: #{"'Open Sans'", sans-serif},
+    header: #{"Roboto", sans-serif},
+    code: #{"'Courier New'", monospace},
+);
+
+@import "node_modules/fundamental-ui/scss/core/settings";
+
+//variables go here
+$fd-background-color: #efefef;
+$fd-ui-header-background-color: rgba(white, 0.1);
+$fd-ui-sidebar-background-color: transparent;
+```
+
+> NOTE: Do not include the `!default` flag on your variables.
+
+That's is how you get started for global definitions.
+
+# Components
+
+With the above setup, you can access your custom variables and properties in component SCSS as well. Just import your settings file and the functions and mixins. _This will be standard for almost all of your component SASS files since you need to access the baseline settings._
+
+**`src/app/app.component.scss`**
+```
+@import '../../../scss/settings.scss';
+@import "node_modules/fundamental-ui/scss/core/functions";
+@import "node_modules/fundamental-ui/scss/core/mixins";
+
+header {
+  background-color: fd-color(background,3);
+  @include fd-type(3,header,light);
+}
+```
+
+You will be able to use the SASS helper functions and mixins to return your customizations so you can avoid hard-coding any foundational values like colors, type, etc.
+
+Thanks!
