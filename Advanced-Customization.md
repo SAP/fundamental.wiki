@@ -1,5 +1,3 @@
-# Advanced Customization
-
 The Fundamental UI SASS source is provided so teams can take full advantage of the CSS toolkit used to build the library.
 
 You can:
