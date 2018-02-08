@@ -10,12 +10,33 @@ You can:
 First, install the NPM package.
 `npm install fundamental-ui --save`
 
-Instead of using the compiled, full library, import specific SASS files into your custom file.
+> The setup below is for Angular CLI apps but the general approach is valid for any framework but the pathing may be slightly different.
+
+You want to store all SASS files together so create a `src/scss` directory that will hold your custom files, and create a primary application stylesheet — here I am using `app.scss`.
+
+Modify `.angular-cli.json` to use this file.
+```
+      "styles": [
+        "scss/app.scss"
+      ],
+```
+
+Also create a file to hold your custom theme properties — here I use `scss/_settings.scss`._The underscore means that this file is a support file and renders no CSS on it's own._
+
+You should have two files now.
 
 ```
-@import "../../node_modules/fundamental-ui/scss/theme/techne";
-@import "../../node_modules/fundamental-ui/scss/core";
-@import "../../node_modules/fundamental-ui/scss/helpers";
+scss
+| _settings.scss
+| app.scss
+```
+
+Instead of using the compiled, full library, we want to import specific baseline SASS files into the primary SASS file. We are creating a new baseline using default and custom settings. _The `core` SCSS files are the heart of the look and feel, they set the styles for HTML elements only and do some normalization._
+
+**`src/scss/app.scss`**
+```
+@import "settings";
+@import "node_modules/fundamental-ui/scss/core";
 ```
 
 
