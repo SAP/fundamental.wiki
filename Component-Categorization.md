@@ -3,6 +3,7 @@
 # Type
 
 # Icons
+- `.sap-icon`
 
 # Core
 ## Elements
@@ -17,53 +18,63 @@
 - `fieldset`
 
 # Layout
-- `.fd-ui .fd-app`
-- `.fd-ui__overlay`
-- `.fd-page`
-- `.fd-section`
-- `.fd-panel`
-- `.fd-container .fd-col`
-
-
-# Components
 ## Templating
 - `.fd-ui, .fd-app`
 - `.fd-page`
 - `.fd-section`
 - `.fd-panel-grid, .fd-panel`
-- `.fd-container, .fd-col
+- `.fd-container, .fd-col`
 
-## Navigation
+# Components
+
+## Application
 - `.fd-global-nav`
 - `.fd-mega-menu`
 - `.fd-side-nav`
 - `.fd-breadcrumb`
 - `.fd-action-bar`
 
-## Blocks
-- `.fd-modal`
-- `.fd-alert`
-- `.fd-badge, .fd-label`
-- `.fd-button, .fd-button-group`
+## Navigation
+- `.fd-tabs`
 - `.fd-dropdown, .fd-contextual-menu`
-- `.fd-form > .fd-form__group`
-- `.fd-icon`
-- `.fd-identifier`
-- `.fd-image`
-- `.fd-inline-help`
-- `.fd-input-group`
 - `.fd-link`
-- `.fd-list-group`
 - `.fd-nav`
 - `.fd-pagination`
-- `.fd-spinner`
-- `.fd-table`
-- `.fd-tile-grid, .fd-tile, .fd-product-tile`
-- `.fd-tabs`
-- `.fd-tag`
+
+## Actions
+- `.fd-button, .fd-button-group`
 - `.fd-toolbar`
+
+## Inputs
+- `.fd-form > .fd-form__group`
+- `.fd-input-group`
 - `.fd-toggle`
-- `.fd-tree
+
+## Lists
+- `.fd-list-group`
+- `.fd-table`
+- `.fd-tree`
+- `.fd-tile-grid, .fd-tile, .fd-product-tile`
+
+## Dialogs
+- `.fd-modal`
+- `.fd-alert`
+
+## Indicators
+- `.fd-badge, .fd-label`
+- `.fd-identifier`
+- `.fd-image`
+- `.fd-spinner`
+- `.fd-tag`
+
+## Assistance
+- `.fd-inline-help`
+
+
+
+
+
+
 
 
 # Helpers
