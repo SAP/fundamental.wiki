@@ -56,7 +56,7 @@
 - `.fd-tree`
 - `.fd-tile-grid, .fd-tile, .fd-product-tile`
 
-## Dialogs
+## Messages
 - `.fd-modal`
 - `.fd-alert`
 
