@@ -17,12 +17,12 @@
 - `fieldset`
 
 # Layout
-.fd-ui .fd-app
-.fd-ui__overlay
-.fd-page
-.fd-section
-.fd-panel
-.fd-container .fd-col
+- `.fd-ui .fd-app`
+- `.fd-ui__overlay`
+- `.fd-page`
+- `.fd-section`
+- `.fd-panel`
+- `.fd-container .fd-col`
 
 
 # Components
