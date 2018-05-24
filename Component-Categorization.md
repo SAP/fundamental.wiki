@@ -22,6 +22,8 @@
 - `.fd-ui, .fd-app`
 - `.fd-page`
 - `.fd-section`
+
+## Containers
 - `.fd-panel-grid, .fd-panel`
 - `.fd-container, .fd-col`
 
