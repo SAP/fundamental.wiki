@@ -36,7 +36,9 @@ Additional component modifications and states
 - Gray badges
 - Green and red secondary buttons
 - Panel description option
-
+- Status indicators with icons
+- Toggle with labels
+- Negative text buttons (red text)
 
 
 ### Plan
