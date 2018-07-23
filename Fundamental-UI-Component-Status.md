@@ -1,10 +1,14 @@
 **WORK IN PROGRESS**
 
-Components Under Development 
+Current Components Development 
 
-| Name | UX | Design | Developed | Documented |  Release | Improvements/Notes |
+| Name | UX | Design | Developed | Documentation |  Release | Notes |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|`.fd-component-name`|
+|`.fd-table`| | | | | | Column sorting, frozen colum | 
+|`.fd-multi-tab` editor| | | | | | Base styles for input and text area | 
+|`.fd-search-box`|  | ✔️  | #458 | na | na |  | 
+|`.fd-combo-box` | | | | | | | 
+
 
 
 Completed Components 
