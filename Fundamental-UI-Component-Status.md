@@ -1,6 +1,13 @@
 **WORK IN PROGRESS**
 
-Components 
+Components Under Development 
+
+| Name | UX | Design | Developed | Documented |  Release | Improvements/Notes |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|`.fd-component-name`|
+
+
+Completed Components 
 
 | Name | UX | Design | Developed | Documented |  Release | Improvements/Notes |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -39,14 +46,8 @@ Components
 |`.fd-` | ✅ | ✅ | ✅| ✅| 
 |`.fd-status-label` | ✅ | ✅ | ✅| ✅| 
 
+
 .fd-
-.fd-
-.fd-
-.fd-
-.fd-
-.fd-
-.fd-
-.fd-panel-grid
 .fd-spinner
 .fd-side-nav
 .fd-table
