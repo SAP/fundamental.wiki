@@ -11,27 +11,41 @@ Components
 |`.fd-button-group` | ✅ | ✅ | ✅| ✅| 
 |`.fd-breadcrumb` | ✅ | ✅ | ✅| ✅| 
 |`.fd-calendar` | ✅ | ✅ | ✅| | 
-.fd-card
-.fd-card-group
-.fd-contextual-menu
-.fd-date-picker
-.fd-dropdown
-.fd-form > .fd-form__group
-.fd-global-nav
-.fd-icon
-.fd-identifier
-.fd-image
-.fd-inline-help
-.fd-input-group
-.fd-link
-.fd-list-group
-.fd-mega-menu
-.fd-menu
-.fd-modal
-.fd-nav
-.fd-pagination
-.fd-popover
-.fd-panel
+|`.fd-card` | ✅ | ✅ | ✅| | 
+|`.fd-card-group` | ✅ | ✅ | ✅| | 
+|`.fd-contextual-menu` | ✅ | ✅ | ✅| | 
+|`.fd-date-picker` | ✅ | ✅ | ✅| | 
+|`.fd-dropdown` | ✅ | ✅ | ✅| | 
+|`.fd-form` | ✅ | ✅ | ✅| | 
+|`.fd-form__group` | ✅ | ✅ | ✅| | 
+|`.fd-global-nav` | ✅ | ✅ | ✅| | 
+|`.fd-icon` | ✅ | ✅ | ✅| | 
+|`.fd-identifier` | ✅ | ✅ | ✅| | 
+|`.fd-image` | ✅ | ✅ | ✅| | 
+|`.fd-inline-help` | ✅ | ✅ | ✅| | 
+|`.fd-input-group` | ✅ | ✅ | ✅| | 
+|`.fd-link` | ✅ | ✅ | ✅| | 
+|`.fd-list-group` | ✅ | ✅ | ✅| | 
+|`.fd-label` | ✅ | ✅ | ✅| | 
+|`.fd-mega-menu` | ✅ | ✅ | ✅| | 
+|`.fd-menu` | ✅ | ✅ | ✅| | 
+|`.fd-modal` | ✅ | ✅ | ✅| | 
+|`.fd-nav` | ✅ | ✅ | ✅| | 
+|`.fd-pagination` | ✅ | ✅ | ✅| | 
+|`.fd-popover` | ✅ | ✅ | ✅| | 
+|`.fd-list-` | ✅ | ✅ | ✅| | 
+
+
+|`.fd-` | ✅ | ✅ | ✅| ✅| 
+|`.fd-status-label` | ✅ | ✅ | ✅| ✅| 
+
+.fd-
+.fd-
+.fd-
+.fd-
+.fd-
+.fd-
+.fd-
 .fd-panel-grid
 .fd-spinner
 .fd-side-nav
@@ -46,7 +60,5 @@ Components
 .fd-tree
 
 
-|`.fd-label` | ✅ | ✅ | ✅| ✅| 
-|`.fd-status-label` | ✅ | ✅ | ✅| ✅| 
 
 
