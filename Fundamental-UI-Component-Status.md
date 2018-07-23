@@ -2,12 +2,12 @@
 
 Current Components Development 
 
-| Name | UX | Design | Developed | Documentation |  Release | Notes |
+| Name | UX | Design | Develop | Documentation |  Release | Notes |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|`.fd-table`| | | | | | Column sorting, frozen colum | 
+|`.fd-table`| ✖️ | | | | | Still waiting on final wires. Column sorting, Frozen Colum | 
 |`.fd-multi-tab` editor| | | | | | Base styles for input and text area | 
-|`.fd-search-box`|  | ✔️  | #458 | na | na |  | 
-|`.fd-combo-box` | | | | | | | 
+|`.fd-search-box`|  | ✔️| #458 |  |  |  | 
+|`.fd-combo-box` | | ✔️| #349 | | | Need alignment on name |
 
 
 
