@@ -4,10 +4,11 @@ Current Components Development
 
 | Name | UX | Design | Develop | Documentation |  Release | Notes |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|`.fd-table`| ✖️ | | | | | Still waiting on final wires. Column sorting, Frozen Colum | 
-|`.fd-multi-tab` editor| | | | | | Base styles for input and text area | 
-|`.fd-search-box`|  | ✔️| #458 |  |  |  | 
-|`.fd-combo-box` | | ✔️| #349 | | | Need alignment on name |
+|`.fd-table`| ✖️ #367 |✖️ | | | | Still waiting on final wires. Proposed improvements - Column sorting, Frozen Colum | 
+|`.fd-multi-tab`| | | | | | Base styles for input and text area | 
+|`.fd-search-box`|  | ✔️| #458 |  |  | Ready for development | 
+|`.fd-combo-box` | | ✔️| #349 | | | final name: COMBO BOX |
+|`.fd-wizard` | #136 | |  | | | Need alignment on wires and overall approach, design still pending. |
 
 
 
