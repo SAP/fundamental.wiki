@@ -8,11 +8,11 @@
 |`.fd-multi-input` |✔️ | | #243 | |  this is broken down into two components combo-box and multi-input. final design pending |
 |`.fd-combo-box` |✔️ | | #349 | | this is broken down into two components combo-box and multi-input. final design pending |
 |`.fd-search-box`|  | ✔️| #458 |  |   Ready for development | 
-|`.fd-global-nav` | | | | | Pending design decisions.  Proposed improvements - Responsive improvements| 
-|`.fd-multi-tab`| | | | |  Base styles for input and text area | 
-|`.fd-table`| ✖️ #367 |✖️ | | |  Still waiting on final wires. Proposed improvements - Column sorting, Frozen Colum | 
-| Responsive Layout | | | | |  Goal is to do some low-hanging adjustments to fix obvious issues like extreme UI padding at small screens. |
-|`.fd-wizard` | #136 | |  | | Need alignment on wires and overall approach, design still pending. |
+|`.fd-global-nav` | | |#363 | | Pending design decisions.  Proposed improvements - Responsive improvements| 
+|`.fd-multi-tab`| | |#445 | |  Base styles for input and text area | 
+|`.fd-table`| ✖️ #367 |✖️ |#450 | |  Still waiting on final wires. Proposed improvements - Column sorting, Frozen Colum | 
+| Responsive Layout | | |#366 | |  Goal is to do some low-hanging adjustments to fix obvious issues like extreme UI padding at small screens. |
+|`.fd-wizard` | #136 | | #354 | | Need alignment on wires and overall approach, design still pending. |
 
 
 
