@@ -7,7 +7,8 @@ Current Components Development
 |`.fd-table`| ✖️ #367 |✖️ | | | | Still waiting on final wires. Proposed improvements - Column sorting, Frozen Colum | 
 |`.fd-multi-tab`| | | | | | Base styles for input and text area | 
 |`.fd-search-box`|  | ✔️| #458 |  |  | Ready for development | 
-|`.fd-combo-box` | | ✔️| #349 | | | final name: COMBO BOX |
+|`.fd-combo-box` |✔️ | | #349 | | | this is broken down into two components combo-box and multi-input. final design pending |
+|`.fd-multi-input` |✔️ | | #243 | | | this is broken down into two components combo-box and multi-input. final design pending |
 |`.fd-wizard` | #136 | |  | | | Need alignment on wires and overall approach, design still pending. |
 
 
