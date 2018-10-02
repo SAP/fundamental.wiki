@@ -1,4 +1,4 @@
-# Welcome to Fundamental UI
+# Welcome to SAP Fiori Fundamentals
 Our release plans are always in flux but we strive to continually improve and enhance the library to meet the needs of SAP dev teams using a variety of technologies.
 
 
