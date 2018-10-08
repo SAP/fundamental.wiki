@@ -2,7 +2,6 @@
 * Design 
 * UX 
 
-
 # Component Development 
 
 * Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
@@ -37,18 +36,15 @@
   * Font Support 
   * Multi Language Support 
  
-
 # Documentation 
 
-* Component usage 
-* Componeny states 
-* Component Modifiers 
-* Components Dependencies 
+* Basic usage 
+* States
+* Modifiers 
+* Dependencies 
 * Links to use cases, demo pages, etc. 
 
 # Milestone 
 * All tickets in the milestone should be closed or removed so that we maintain what is completed in the milestone is what is delivered/deployed. 
-* 
-
-
-* All milestone 
+* Tested on the staging server 
+* Approved by at least one dev 
