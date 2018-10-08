@@ -1,6 +1,6 @@
 # Component Development 
 
-* Data Model - Each component should have a complete and accurate data model in data.json file with the following properties 
+* Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
    * Version 
    * Name
    * Properties 
