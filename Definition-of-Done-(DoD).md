@@ -43,11 +43,12 @@
 * Component usage 
 * Componeny states 
 * Component Modifiers 
-* Related Components 
+* Components Dependencies 
+* Links to use cases, demo pages, etc. 
 
 # Milestone 
 * All tickets in the milestone should be closed or removed so that we maintain what is completed in the milestone is what is delivered/deployed. 
 * 
 
 
-* All milesone 
+* All milestone 
