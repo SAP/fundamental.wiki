@@ -14,8 +14,7 @@
   * Use/Create SCSS mixins, functions as appropriate 
   * Variables for theme access
   * No SCSS compilation errors
-  * 
-
+ 
 * Accessibility
   * Keyboard Support 
   * Color Contrast
@@ -36,6 +35,14 @@
 
 # Documentation 
 
+* Component usage 
+* Componeny states 
+* Component Modifiers 
+* Related Components 
+
 # Milestone 
+* All tickets in the milestone should be closed or removed so that we maintain what is completed in the milestone is what is delivered/deployed. 
+* 
+
 
 * All milesone 
