@@ -1,3 +1,8 @@
+# Component Design 
+* Design 
+* UX 
+
+
 # Component Development 
 
 * Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
@@ -9,15 +14,15 @@
    * Aria 
 
 * SCSS
-  * Use of the toolkit(fd-colors, fd-space, etc)
+  * Use of the toolkit features(fd-colors, fd-space, etc)
   * Use of BEM Methodology 
-  * Use/Create SCSS mixins, functions as appropriate 
+  * Use/Create SCSS mixins and functions as appropriate 
   * Variables for theme access
-  * No SCSS compilation errors
+  * No SCSS compilation errors 
  
 * Accessibility
-  * Keyboard Support 
-  * Color Contrast
+  * Keyboard support 
+  * Color contrast
   * ARIA attributes 
   
 * Theme support
