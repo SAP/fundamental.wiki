@@ -1,11 +1,26 @@
 # Component Development 
 
+* Data Model - Each component should have a complete and accurate data model in data.json file with the following properties 
+   * Version 
+   * Name
+   * Properties 
+   * Modifiers 
+   * States 
+   * Aria 
+
+* SCSS
+  * Use of the toolkit(fd-colors, fd-space, etc)
+  * Use of BEM Methodology 
+  * Use/Create SCSS mixins, functions as appropriate 
+  * Variables for theme access
+  * No SCSS compilation errors
+  * 
+
 * Accessibility
   * Keyboard Support 
   * Color Contrast
   * ARIA attributes 
   
-
 * Theme support
   * Default 
   * Light
@@ -16,10 +31,10 @@
 * Internationalization
   * RTL Support 
   * Font Support 
-  *  
+  * Multi Language Support 
  
 
-# Documentaiton 
+# Documentation 
 
 # Milestone 
 
