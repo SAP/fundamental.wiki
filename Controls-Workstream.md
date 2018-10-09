@@ -20,16 +20,27 @@ Agreed upon UI Text
 | Discard  |  Discard a draft for a new object, or a draft version containing changes to an existing object. Use “Discard” if the object or item has not yet been actively saved by the user. |
 | Delete   |  Delete the object or item itself. Use “Delete” if the object or item has already been actively saved. |
 | Edit     |  Trigger Action: Make changes to an existing object. |
-| Filter   |  Depends on the context. Typically an icon text (e.g. to filter table entries). See Icons tab. |
+| Filter   |  Depends on the context. Typically an icon text (e.g. to filter table entries). See the Icons tab. |
 | Forward  |  Forward a request to a manager or decision-maker. |
-| Next     |  Continue to the next screen (in a workflow with sequence of activities). |
+| Next     |  Continue to the next screen (in a workflow with the sequence of activities). |
 | OK       |  Confirm settings that may or may not have been changed (for example, filter settings for a table).Note: In most cases, a specific action verb is preferable. |
 | Reject   |  Refuse permission. (Pos: Approve) |
 | Remove   |  Remove the reference to an item (e.g. remove a person from a distribution list). (Pos: Add) |
 | Save     |  Standard action for saving changes to existing objects when no workflow is being triggered. |
-| Share    |  Tooltip text for the  share icon . Opens a menu with sharing actions. |
+| Share    |  Tooltip text for the share icon . Opens a menu with sharing actions. |
 | Show Less|  Collapse a list or screen area. (Also 'Show [n] less') |
 | Show More|  Expand a list or screen area (Also 'Show [n] more') |
 | Sign In  |  Log on to SAP Fiori. |
 | Sign Out |  Log off SAP Fiori. |
 | Submit   |  Submit to a workflow (for example, for manager approval). |
+
+Additional Agreements 
+
+| UI Text  |   Description |
+|----------|:-------------:|
+| Create and New |  Finalizing action: Create an object from scratch and return to the create screen to add another new object. |
+| Save As        |  Triggering action: Save an copy of an existing object with any changes made. (Finalizing action: Save) |
+| Create         |  Triggering action: Save an copy of an existing object with any changes made. (Finalizing action: Save) |
+| Save and Next  |  Finalizing action: Use when editing a series of existing objects.|
+| Finish         |  FinishTrigger the completion of a workflow or process where finishing the workflow closes the loop on the process. Other labels may be used when finalizing action kicks off a subsequent process. |
+
