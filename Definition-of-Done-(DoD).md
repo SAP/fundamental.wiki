@@ -38,11 +38,13 @@
  
 # Documentation 
 
-* Basic usage 
+* Usage
 * States
 * Modifiers 
-* Dependencies 
-* Links to use cases, demo pages, etc. 
+* Layout
+* Responsiveness 
+* Behaviour and Interaction
+* Resources 
 
 # Milestone 
 * All tickets in the milestone should be closed or removed so that we maintain what is completed in the milestone is what is delivered/deployed. 
