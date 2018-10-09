@@ -1,4 +1,15 @@
 # Controls 
+* Link
+* Label
+* Button
+* Dialog
+* Check Box
+* Combo Box
+* Date Picker
+* Radio Button
+* Select
+* Text Area
+* Input Field
 
 # Icons 
 
