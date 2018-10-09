@@ -1,17 +1,18 @@
 <h6>Upto date with Sep 2018 results</h6>
 
-# Controls 
-* Link
-* Label
-* Button
-* Dialog
-* Check Box
-* Combo Box
-* Date Picker
-* Radio Button
-* Select
-* Text Area
-* Input Field
+# Controls
+
+* Link ✔️
+* Label ✔️
+* Button ✔️
+* Dialog ✔️
+* Check Box ✔️
+* Combo Box (part of input) 
+* Date Picker (part of input) 
+* Radio Button ✔️
+* Select (part of input) 
+* Text Area ✔️
+* Input Field (part of input) 
 
 # Icons 
 ![](https://user-images.githubusercontent.com/15215400/46690150-39981a00-cbc7-11e8-83b5-51a9729d5b36.png)
