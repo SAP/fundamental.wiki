@@ -17,6 +17,9 @@
  - Shellbar
  - Navigation
  - Viewports
+- App navigation, horizontal, vertical
+- Footer
+- Layers
 
 ### Standardize component states for design
 - Empty
@@ -42,6 +45,12 @@
 ### CSS Variables
 - SASS for authoring, CSS for styling
 
+
+### Improves responsiveness for small screens
+- Spacing and gutters
+- Built-in component behaviors
+
+
 ### Modularize component groups
 - Core
 - Layout
@@ -51,15 +60,48 @@
 - Helpers
 - Icons
 
-### Browser support
-- IE11?
+### Organizes inputs
+- Date picker
+- Time picker
+- Multi-tab editor
+- Multi-input
+- Search #457
+
+
+### Testing guidelines
+- Browser support, IE11?
+- Definition of Done
 
 
 ### Enable theming
 - Generate default and dark theme
 - Allow for run-time switching
 
+### Additional component modifications and states
+- Collapsible panels
+- Product tile indicator/action
+- Loading states
 
+### Addt'l layouts and floorplans
+- Three column
+- Wizard
+- Overview
+
+
+#### Starter pages
+- Object
+
+### UX tools
+- Axure
+- Sketch
+
+
+### Training
+Angular and React sample, demonstrate navigation and responsive behaviors
+- Overview
+- Landing list
+- List
+- Object 
 
 
 ---- 
