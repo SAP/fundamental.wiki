@@ -11,7 +11,13 @@
   * `*` is used to indicate required label and a `:` for accessibility (screen readers work better if there is colon). 
   * Example - `Lable:*`
   * Optional error state could include an icon before the text - `[i]Lable:*` 
-* Button ✔️
+
+* Button
+  * The button consists of one or two clickable areas. The first area can either contain text or any kind of content. The second area (optional) contains a drop-down arrow. <BR><img width="413"  src="https://user-images.githubusercontent.com/15215400/46753089-7e35bb00-cc84-11e8-8c25-11dea3609603.png"> <br> 
+  * Split button with actions <br> <img width="157" src="https://user-images.githubusercontent.com/15215400/46753528-bee20400-cc85-11e8-9a6b-56c9fb732e06.png">
+
+
+
 * Dialog ✔️
 * Check Box ✔️
 * Combo Box (part of input) 
