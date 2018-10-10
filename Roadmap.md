@@ -40,6 +40,7 @@
 - Spacing, compact
 
 ### CSS Variables
+- SASS for authoring, CSS for styling
 
 ### Modularize component groups
 - Core
