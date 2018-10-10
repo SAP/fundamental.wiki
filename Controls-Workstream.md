@@ -18,11 +18,16 @@
 
 
 
-* Dialog (new)
+* Dialog :new:
   * simlar to `fd-modal`, but does not dim out the background <br><img width="367" src="https://user-images.githubusercontent.com/15215400/46756799-e63ccf00-cc8d-11e8-9125-f81fbe5135d9.png"><br>
   * [Full specs](https://teams.microsoft.com/_#/pptx/viewer/teams/https%3A~2F~2Fsap.sharepoint.com~2Fteams~2FDDBWorkstreams~2FShared%20Documents~2FDesign%20Specifications~2FSpecifications~2FControls~2FDialog.pptx?threadId=19%3A6d7fc92ef619458eb00db162f50935e0%40thread.skype&baseUrl=https%3A~2F~2Fsap.sharepoint.com~2Fteams~2FDDBWorkstreams&fileId=719219C1-45D0-4962-801B-86A711BB56E3&ctx=files&viewerAction=view)
 
-* Check Box ✔️
+* Check Box
+  * Keyboard support - border around the label as well as the checkbox <br><img width="662" src="https://user-images.githubusercontent.com/15215400/46757801-ceb31580-cc90-11e8-968f-cc7e7d77b212.png"><br>
+  * Semantic colors <br><img width="203" src="https://user-images.githubusercontent.com/15215400/46757870-0621c200-cc91-11e8-82cb-852e9c659d70.png"><br>
+  * Cozy/compact support
+  * RTL, LTR
+ 
 * Combo Box (part of input) 
 * Date Picker (part of input) 
 * Radio Button ✔️
