@@ -2,7 +2,9 @@
 
 # Controls
 
-* Link ✔️
+* Link 
+  * support for an inline icon (optional)
+  * outline for keyboard support 
 * Label ✔️
 * Button ✔️
 * Dialog ✔️
