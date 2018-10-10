@@ -1,4 +1,4 @@
-
+# Topics
 
 ### Update foundation to reflect consistent Fiori 3.0 design direction
  - Colors grouping and naming
@@ -14,6 +14,29 @@
 
 
 ### Adjust components to reflect decisions of floorplans workstream
+ - Change button order in action bar and modals
+ - Add bottom action bar component
+
+
+### Standardize and document component data model
+- Properties
+- Modifiers, contexts, classes
+- States, aria
+
+### Implement opt-in contexts for components
+- RTL
+- Spacing, compact
+
+
+### Modularize component groups
+- Core
+- Layout
+- Shell
+- Floorplans
+- Components
+- Helpers
+- Icons
+
 
 ---- 
 
