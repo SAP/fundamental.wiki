@@ -3,9 +3,14 @@
 # Controls
 
 * Link 
-  * support for an inline icon (optional)
-  * outline for keyboard support 
-* Label ✔️
+  * Support for an inline icon (optional) 
+  * Outline for keyboard support 
+
+* Label
+  * Label is only used in the context of a form element and not the same use cases as `fd-label`or `fd-satus-label`
+  * `*` is used to indicate required label and a `:` for accessibility (screen readers work better if there is colon). 
+  * Example - `Lable:*`
+  * Optional error state could include an icon before the text - `[i]Lable:*` 
 * Button ✔️
 * Dialog ✔️
 * Check Box ✔️
