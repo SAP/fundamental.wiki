@@ -29,11 +29,18 @@
   * RTL, LTR
  
 * Combo Box (part of input) 
-* Date Picker (part of input) 
+* Date Picker
+  * Time picker diffrent from current fdui implimentation <br><img width="220" src="https://user-images.githubusercontent.com/15215400/46811364-3b351f80-cd38-11e8-8dfd-3ba5c129802b.png"><br>
 * Radio Button ✔️
 * Select (part of input) 
 * Text Area ✔️
-* Input Field (part of input) 
+* Input Field
+  * token support inside an input field<br><img width="291" src="https://user-images.githubusercontent.com/15215400/46811096-b2b67f00-cd37-11e8-9d47-900975930885.png"><br>
+  * RTL support
+  
+
+
+
 
 # Icons 
 ![](https://user-images.githubusercontent.com/15215400/46690150-39981a00-cbc7-11e8-83b5-51a9729d5b36.png)
