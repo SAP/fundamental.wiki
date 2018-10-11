@@ -10,7 +10,7 @@
   * Label is only used in the context of a form element and not the same use cases as `fd-label`or `fd-satus-label`
   * `*` is used to indicate required label and a `:` for accessibility (screen readers work better if there is colon). 
   * Example - `Lable:*`
-  * Optional error state could include an icon before the text - `[i]Lable:*` 
+  * Optional error state could include an icon before the text - `[i]Label:*` 
 
 * Button
   * The button consists of one or two clickable areas. The first area can either contain text or any kind of content. The second area (optional) contains a drop-down arrow. <BR><img width="413"  src="https://user-images.githubusercontent.com/15215400/46753089-7e35bb00-cc84-11e8-8c25-11dea3609603.png"> <br> 
