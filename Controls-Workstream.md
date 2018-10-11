@@ -45,7 +45,8 @@
 
 ### Text Area
 * The maximum length of the content shall be defined in characters. If defined, the number of remaining / exceeding characters are shown
-<br><img width="463" alt="screen shot 2018-10-11 at 10 08 54 am" src="https://user-images.githubusercontent.com/15215400/46814134-b2b97d80-cd3d-11e8-9c0e-8ea65e30db68.png">
+<br><img width="463" alt="screen shot 2018-10-11 at 10 08 54 am" src="https://user-images.githubusercontent.com/15215400/46814134-b2b97d80-cd3d-11e8-9c0e-8ea65e30db68.png"><br>
+* We don't show any error states for text area (same as input states) 
 
 ### Input Field
 * token support inside an input field<br><img width="291" src="https://user-images.githubusercontent.com/15215400/46811096-b2b67f00-cd37-11e8-9d47-900975930885.png"><br>
