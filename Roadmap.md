@@ -1,25 +1,6 @@
-# Topics
+# Roadmap planning topics
 
-### Update foundation to reflect consistent Fiori 3.0 design direction
- - Colors grouping and naming
- - Type, sizes, weights
- - Buttons, rename and add new colors, cut down the sizes to two, no icon+text
- - Metrics, default and compact
- - Layout, breakpoints, grid, letterbox
-
-### Adjust components to reflect consistent UX agreements of the controls workstream
- - Icons, buttons
- - UI text
-
-  
-### Update application shell to reflect Fiori 3.0 design direction
-- Shell adjustments
- - Shellbar
- - Navigation
- - Viewports
-- App navigation, horizontal, vertical
-- Footer
-- Layers
+Topics to be planned for design and development.
 
 ### Standardize component states for design
 - Empty
@@ -78,6 +59,8 @@
 - Allow for run-time switching
 
 ### Additional component modifications and states
+- Table sorting
+- Gray badges
 - Collapsible panels
 - Product tile indicator/action
 - Loading states
@@ -101,23 +84,4 @@ Angular and React sample, demonstrate navigation and responsive behaviors
 - Overview
 - Landing list
 - List
-- Object 
-
-
----- 
-
-## 2018 Q4
-
-## 2019 Q1
-
-
-
-## 2019 Q2
-
-
-
-## 2019 Q3
-
-
-
-## 2019 Q4
+- Object
