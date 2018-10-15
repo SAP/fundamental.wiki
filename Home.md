@@ -11,7 +11,7 @@ We are committed to following fast so our release plans are constantly being re-
 ### Update foundation to reflect consistent Fiori 3.0 design direction
  - Colors grouping and naming
  - Type, sizes, weights
- - Buttons, rename and add new colors, cut down the sizes to two, no icon+text
+ - Buttons, rename and add new colors, cut down the sizes to two, <s>no icon+text</s>
  - Metrics, default and compact
  - Layout, breakpoints, grid, letterbox
 
