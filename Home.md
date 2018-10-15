@@ -16,17 +16,17 @@ We are committed to following fast so our release plans are constantly being re-
  - Layout, breakpoints, grid, letterbox
 
 #### Look
-- [ ] Type sizes #741
-- [ ] Core colors #739
-- [ ] State colors #734
-- [ ] Accent colors #733
-- [ ] Default theme #735
-- [ ] Dark theme #743, #744
-- [ ] Text types #745
-- [ ] Font weight #746
-- [ ] Breakpoints #747
-- [ ] Spacing #749
-- [ ] Metrics #750
+- [ ] [Type sizes](/SAP/fundamental/issues/741)
+- [ ] [Core colors](/SAP/fundamental/issues/739)
+- [ ] [State colors](/SAP/fundamental/issues/734)
+- [ ] [Accent colors](/SAP/fundamental/issues/733)
+- [ ] [Default theme](/SAP/fundamental/issues/735)
+- [ ] [Dark theme](/SAP/fundamental/issues/743) and [distribution](/SAP/fundamental/issues/744)
+- [ ] [Text types](/SAP/fundamental/issues/745)
+- [ ] [Font weight](/SAP/fundamental/issues/746)
+- [ ] [Breakpoints](/SAP/fundamental/issues/747)
+- [ ] [Spacing](/SAP/fundamental/issues/749)
+- [ ] [Metrics](/SAP/fundamental/issues/750)
 
 
 ### Update application shell to reflect Fiori 3.0 design direction
@@ -39,15 +39,15 @@ We are committed to following fast so our release plans are constantly being re-
 - Layers
 
 #### Shell
-- [ ] Layout structure #666
-- [ ] Header #667
-- [ ] Branding #674
-- [ ] Product nav #673
-- [ ] Search #672
-- [ ] Notifications #671
-- [ ] User menu #670
-- [ ] Product switcher #669
-- [ ] Application navigation #668
+- [ ] [Layout structure](/SAP/fundamental/issues/666)
+- [ ] [Header](/SAP/fundamental/issues/667)
+- [ ] [Branding](/SAP/fundamental/issues/674)
+- [ ] [Product nav](/SAP/fundamental/issues/673)
+- [ ] [Search](/SAP/fundamental/issues/672)
+- [ ] [Notifications](/SAP/fundamental/issues/671)
+- [ ] [User menu](/SAP/fundamental/issues/670)
+- [ ] [Product switcher](/SAP/fundamental/issues/669)
+- [ ] [Application navigation](/SAP/fundamental/issues/668)
 
 
 ### Adjust components to reflect consistent UX agreements of the controls workstream
@@ -56,8 +56,8 @@ We are committed to following fast so our release plans are constantly being re-
 
 
 #### Controls
-- [ ] Buttons #748
-- [ ] Split button #751
+- [ ] [Buttons](/SAP/fundamental/issues/748)
+- [ ] [Split button](/SAP/fundamental/issues/751)
 
 
 ## Release 1.3.1
