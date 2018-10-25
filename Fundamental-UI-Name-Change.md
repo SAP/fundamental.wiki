@@ -1,5 +1,5 @@
 ## What's happening? 
-For better naming alignment and consistency we are renaming the **Fundamental UI** library to **Fiori Fundamentals**. The name change will impact in the following: 
+For better alignment and consistency in naming, **Fundamental UI** will be renamed to **Fiori Fundamentals**. The name change will impact in the following: 
 
 * Git Repository
 * NPM Package
@@ -17,21 +17,21 @@ For better naming alignment and consistency we are renaming the **Fundamental UI
 
 ### NPM Package 
 * The current **NPM Package** `fundamental ui` will be deprecated in favor of the one with the new name `fiori-fundamentals`. 
-* All previous versions of `fundamental-ui` will to work and be available via NPM
+* All previous versions of `fundamental-ui` will continue to work and will be available via NPM
 
 **TODO:** 
 * Update your project's NPM depencency from `fundamental-ui` to `fiori-fundamentals`
-* Update any build server build scripts from `fundamental-ui` to `fiori-fundamentals` 
+* Update any server build, CI scripts from `fundamental-ui` to `fiori-fundamentals` 
 * NPM install command changes from `npm i fundamental-ui` to `npm i fiori-fundamentals` 
 
 ### CDN Links
-* Old CDN Links will continue to work 
 * CDN Link will change from `https://unpkg.com/fundamental-ui/dist/fundamental-ui.min.css` to `https://unpkg.com/fiori-fundamentals/dist/fundamental-ui.min.css`
+* Old CDN Links will continue to work 
 
 **TODO:** 
-* Change any refernce to the CDN link in your project to new location - `https://unpkg.com/fiori-fundamental@latest/dist/fundamental-ui.min.css` 
+* Change any refernce to the CDN link in your project to new location - `https://unpkg.com/fiori-fundamental@latest/dist/fiori-fundamentals.min.css` 
+ls
 
 ### Questions or Support 
-You can send an email to fundamental@sap.com if you have any questions or concerns regarding this change 
-
+You can send an email to fundamental@sap.com if you have any questions or concerns regarding this change.
 
