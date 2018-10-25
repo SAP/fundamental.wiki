@@ -1,0 +1,20 @@
+# Nunjucks templates
+
+Simple components
+
+```
+{% macro tag(properties={}, modifier={}, state={}, aria={}) -%}
+<span class="fd-tag{{ modifier.block | modifier('tag') }}{{ state | state }}"{{ aria | aria }} role="button">{{ properties.label }}</span>
+{%- endmacro %}
+
+```
+
+## Properties
+
+<!--
+tag:
+    properties={},
+    modifier={ block: [] },
+    state={},
+    aria={}
+-->
