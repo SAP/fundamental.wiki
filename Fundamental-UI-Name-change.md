@@ -3,7 +3,8 @@ For better naming alignment and consistency we are renaming the **Fundamental UI
 
 * Git Repository
 * NPM Package
-* CDN link 
+* CDN links
+
 ## What do I need to do? 
 
 ### Git Repository 
