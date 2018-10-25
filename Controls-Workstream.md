@@ -14,7 +14,7 @@
  
 ### Combo Box (part of input) 
 
-### [Date Picker](https://github.com/SAP/fundamental/issues/758)
+### [Date Picker  (part of input) ](https://github.com/SAP/fundamental/issues/758)
 
 ### [Radio Button](https://github.com/SAP/fundamental/issues/757)
 
