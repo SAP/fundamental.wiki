@@ -35,6 +35,9 @@
   * RTL Support 
   * Font Support 
   * Multi Language Support 
+
+* Interoperability
+  * Compatible with Bootstrap  
  
 # Documentation 
 
