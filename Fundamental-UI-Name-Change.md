@@ -4,6 +4,7 @@ For better alignment and consistency in naming, **Fundamental UI** will be renam
 * Git Repository
 * NPM Package
 * CDN links
+* Documentation Site 
 
 ## What do I need to do? 
 
@@ -31,6 +32,9 @@ For better alignment and consistency in naming, **Fundamental UI** will be renam
 **TODO:** 
 * Change any refernce to the CDN link in your project to new location - `https://unpkg.com/fiori-fundamental@latest/dist/fiori-fundamentals.min.css` 
 ls
+
+### Documentation Site 
+Documentation site link will change from `https://sap.github.io/fundamental/` to `https://sap.github.io/fiori-fundamentals/`
 
 ### Questions or Support 
 You can send an email to fundamental@sap.com if you have any questions or concerns regarding this change.
