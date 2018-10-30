@@ -1,8 +1,8 @@
 # Component Design 
 * Design 
-* UX 
+* UX/Visual
 
-# Component Design
+# Component UX/Visual
 
 * Align and reuse the concepts from the applicable workstream specifications
 * Ensure requirements are aligned with all known stakeholders that come out of the workstream
