@@ -13,9 +13,13 @@
 * Include complete documentation based on specifications from workstreams as well as additional states that have been identified during the design process (Intro, Usage & States, Structure, Behavior & Interactions, Responsive & Adaptive)
 * Support for responsive / adaptive wireframes
 
+***
+
 * Support for responsive / adaptive visuals 
 * Visual designs created for components and added to the Github Design Issue
 * Designs added to Zeplin
+
+***
 
 * Documentation issue created in Github (UX)
 * Handover to Sketch library (Gerry Keane in Global Design - gerard.keane@sap.com)
