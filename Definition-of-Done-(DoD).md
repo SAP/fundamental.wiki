@@ -1,8 +1,8 @@
-# Component Design 
+## Component Design includes:
 * Design 
 * UX/Visual
 
-## # Component UX/Visual
+## Component UX/Visual
 
 * Align and reuse the concepts from the applicable workstream specifications
 * Ensure requirements are aligned with all known stakeholders that come out of the workstream
@@ -20,7 +20,7 @@
 * Handover to Sketch library (Gerry Keane in Global Design - gerard.keane@sap.com)
 * Handover to Axure library (Dublin team?)
 
-## # Component Development 
+## Component Development 
 
 * Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
    * Version 
