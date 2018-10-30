@@ -2,6 +2,24 @@
 * Design 
 * UX 
 
+# Component Design
+
+* Align and reuse the concepts from the applicable workstream specifications
+* Ensure requirements are aligned with all known stakeholders that come out of the workstream
+* Ensure that is an existing component can be used as a part of the new component, it is referenced and used as part of that component/group (i.e. toolbar)
+* One option does not fit all applications. Offer options that accommodate both simple and complex situations (i.e. a lot of data versus small amount of data, long forms v short forms)
+* Wireframes will include states (where applicable)
+* Include complete documentation based on specifications from workstreams as well as additional states that have been identified during the design process (Intro, Usage & States, Structure, Behavior & Interactions, Responsive & Adaptive)
+* Support for responsive / adaptive wireframes
+
+* Support for responsive / adaptive visuals 
+* Visual designs created for components and added to the Github Design Issue
+* Designs added to Zeplin
+
+* Documentation issue created in Github (UX)
+* Handover to Sketch library (Gerry Keane in Global Design - gerard.keane@sap.com)
+* Handover to Axure library (Dublin team?)
+
 # Component Development 
 
 * Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
