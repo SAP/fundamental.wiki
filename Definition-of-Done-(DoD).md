@@ -1,6 +1,7 @@
 ## Component Design includes:
-* Design 
 * UX/Visual
+* Design 
+
 
 ## Component UX/Visual
 
