@@ -75,5 +75,6 @@
 
 # Milestone 
 * All tickets in the milestone should be closed or removed so that we maintain what is completed in the milestone is what is delivered/deployed. 
+* All related components that were updated during a milestone should also have accompanying documentation
 * Tested on the staging server 
 * Approved by at least one dev 
