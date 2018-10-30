@@ -1,4 +1,4 @@
-## Component Design includes:
+# Component Design
 * UX/Visual
 * Design 
 
