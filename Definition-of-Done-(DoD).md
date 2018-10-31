@@ -41,6 +41,7 @@
   * Use of BEM Methodology 
   * Use/Create SCSS mixins and functions as appropriate 
   * Variables for theme access
+  * Should have correct z-index
   * No SCSS compilation errors 
  
 * Accessibility
