@@ -1,7 +1,16 @@
+## High Level DoD of a Component 
 
-## Component UX/Visual
+- [ ] Component is in line with DDB workstreams
+- [ ] Approved by UX 
+- [ ] Appoved by Design 
+- [ ] Code Complete 
+- [ ] Tested 
+- [ ] Documented 
+- [ ] Released 
 
-### UX
+### Component UX/Visual
+
+#### UX
   * Align and reuse the concepts from the applicable workstream specifications
 * Ensure requirements are aligned with all known stakeholders that come out of the workstream
 * Ensure that is an existing component can be used as a part of the new component, it is referenced and used as part of that component/group (i.e. toolbar)
@@ -23,6 +32,15 @@
 * Handover to Axure library (Dublin team?)
 
 ## Component Development 
+
+- [ ] Data Model is accurate
+- [ ] Code Reviewed
+- [ ] Design Reviewed
+- [ ] UX Reviewed
+- [ ] Visual Regression is done
+- [ ] 
+
+
 
 * Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
    * Version 
