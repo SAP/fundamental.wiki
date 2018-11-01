@@ -1,8 +1,6 @@
 ## High Level DoD of a Component 
 
-- [ ] Component is in line with DDB workstreams
-- [ ] Approved by UX 
-- [ ] Appoved by Design 
+- [ ] Component UX and Design is in line with DDB workstreams
 - [ ] Code Complete 
 - [ ] Tested 
 - [ ] Documented 
@@ -33,14 +31,14 @@
 
 ## Component Development 
 
+### Code Complete DOD 
 - [ ] Data Model is accurate
-- [ ] Code Reviewed
-- [ ] Design Reviewed
-- [ ] UX Reviewed
-- [ ] Visual Regression is done
-- [ ] 
-
-
+- [ ] SCSS linting is done 
+- [ ] Markup ??? 
+- [ ] Acessibility standards met 
+- [ ] Theme Support 
+- [ ] Localiation/Internationalization Support
+- [ ] Documented is complete 
 
 * Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
    * Version 
@@ -74,9 +72,6 @@
   * RTL Support 
   * Font Support 
   * Multi Language Support 
-
-* Interoperability
-  * Compatible with Bootstrap  
  
 # Documentation 
 
