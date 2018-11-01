@@ -1,10 +1,26 @@
-## High Level DoD of a Component 
+## High-Level DoD of a Component 
 
 - [ ] Component UX and Design is in line with DDB workstreams
 - [ ] Code Complete 
 - [ ] Tested 
 - [ ] Documented 
 - [ ] Released 
+
+### Code Complete DOD 
+- [ ] Data Model is Accurate
+- [ ] Acessibility Standards are met 
+- [ ] Works with Dark Theme 
+- [ ] Works in Compact mode 
+- [ ] Localiation/Internationalization Support
+
+
+### Testing DoD
+- [ ] SCSS linted (nothing in place yet) 
+- [ ] Markup??? (nothing in place yet 
+- [ ] Visual regression tests passed (BackStop JS POC) 
+
+
+### Documentation DoD 
 
 ### Component UX/Visual
 
@@ -29,16 +45,7 @@
 * Handover to Sketch library (Gerry Keane in Global Design - gerard.keane@sap.com)
 * Handover to Axure library (Dublin team?)
 
-## Component Development 
-
-### Code Complete DOD 
-- [ ] Data Model is accurate
-- [ ] SCSS linting is done 
-- [ ] Markup ??? 
-- [ ] Acessibility standards met 
-- [ ] Theme Support 
-- [ ] Localiation/Internationalization Support
-- [ ] Documented is complete 
+## Component Development Guidelines 
 
 * Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
    * Version 
