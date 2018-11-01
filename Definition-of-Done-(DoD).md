@@ -1,7 +1,3 @@
-## Component Design includes
-* UX/Visual
-* Design 
-
 
 ## Component UX/Visual
 
@@ -9,7 +5,7 @@
   * Align and reuse the concepts from the applicable workstream specifications
 * Ensure requirements are aligned with all known stakeholders that come out of the workstream
 * Ensure that is an existing component can be used as a part of the new component, it is referenced and used as part of that component/group (i.e. toolbar)
-* One option does not fit all applications. Offer options that accommodate both simple and complex situations (i.e. a lot of data versus small amount of data, long forms v short forms)
+* One option does not fit all applications. Offer options that accommodate both simple and complex situations (i.e. a lot of data versus a small amount of data, long forms v short forms)
 * Wireframes will include states (where applicable)
 * Include complete documentation based on specifications from workstreams as well as additional states that have been identified during the design process (Intro, Usage & States, Structure, Behavior & Interactions, Responsive & Adaptive)
 * Support for responsive / adaptive wireframes
