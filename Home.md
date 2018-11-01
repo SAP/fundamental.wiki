@@ -60,11 +60,13 @@ We are committed to following fast so our release plans are constantly being re-
 - [ ] [Split button](/SAP/fundamental/issues/751)
 
 
-## Release 1.3.1
+## [Release 1.3.1](https://github.com/SAP/fundamental/releases/tag/v1.3.1)
+> **2018 Q4**
+> Patch release 
+
+## Release 1.3.2
 > **2018 Q4**
 > THEME: MVS enhancements, fixes, improvements
-
-
 
 
 ## [Release 1.4.0](https://github.com/SAP/fundamental/milestone/14)
