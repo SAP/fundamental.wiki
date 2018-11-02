@@ -21,6 +21,9 @@
 
 
 ### Documentation DoD 
+- [ ] Docs page follows DDB controls workstream structure 
+- [ ] Free of typos 
+- [ ] Does not have any broken links 
 
 ### Component UX/Visual
 
