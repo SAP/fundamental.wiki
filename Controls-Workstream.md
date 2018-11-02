@@ -1,4 +1,4 @@
-<h6>Upto date with Sep 2018 results</h6>
+# Sep 2018 results
 
 ## Controls
 
@@ -69,3 +69,27 @@ Additional Agreements
 | Save and Next  |  Finalizing action: Use when editing a series of existing objects.|
 | Finish         |  FinishTrigger the completion of a workflow or process where finishing the workflow closes the loop on the process. Other labels may be used when finalizing action kicks off a subsequent process. |
 
+
+# Oct-Nov 2018 (in progress) 
+
+## Controls 
+* Toolbar 
+* Toolbar - Header Toolbar 
+* Toolbar - Footer Toolbar 
+* Toolbar - Table Toolbar 
+* Tab Strip / Container 
+* Panel 
+* Form 
+* Avatar 
+* Busy Indicator 
+* Text 
+* Title 
+* List 
+* Message Toast 
+* Radio Button Group 
+* Search Field 
+* Header Container 
+
+## Icons 
+
+## UI Text 
