@@ -2,27 +2,30 @@
 
 ## Controls
 
+Done 
 * [Link](https://github.com/SAP/fundamental/issues/752)
 
 * [Label](https://github.com/SAP/fundamental/issues/753)
 
-* [Button](https://github.com/SAP/fundamental/issues/751)
-
-* [Dialog](https://github.com/SAP/fundamental/issues/754) :new:
 
 * [Check Box](https://github.com/SAP/fundamental/issues/756)
  
 * Combo Box (part of input) 
 
-* [Date Picker  (part of input) ](https://github.com/SAP/fundamental/issues/758)
-
 * [Radio Button](https://github.com/SAP/fundamental/issues/757)
 
 * Select (part of input) 
 
+* [Input Field](https://github.com/SAP/fundamental/issues/760)
+
+In progress 
+* [Date Picker  (part of input) ](https://github.com/SAP/fundamental/issues/758)
 * [Text Area](https://github.com/SAP/fundamental/issues/759)
 
-* [Input Field](https://github.com/SAP/fundamental/issues/760)
+* [Button](https://github.com/SAP/fundamental/issues/751)
+
+* [Dialog](https://github.com/SAP/fundamental/issues/754) :new:
+
   
 ## Icons 
 ![](https://user-images.githubusercontent.com/15215400/46690150-39981a00-cbc7-11e8-83b5-51a9729d5b36.png)
