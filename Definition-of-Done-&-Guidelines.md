@@ -25,6 +25,10 @@
 - [ ] Free of typos 
 - [ ] Does not have any broken links 
 
+<hr> 
+
+# Guidelines 
+
 ### Component UX/Visual
 
 #### UX
