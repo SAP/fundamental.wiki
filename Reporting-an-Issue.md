@@ -6,7 +6,7 @@ Please see below for more details.
 
 # COMPONENT REQUEST
 
-> When requesting a brand new component or enhancement to an existing component, please include sketches, wireframes, and detailed descriptions as required to explain the need and use cases.
+#### When requesting a brand new component or enhancement to an existing component, please include sketches, wireframes, and detailed descriptions as required to explain the need and use cases.
 
 <!--
 Before opening:
