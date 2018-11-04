@@ -1,9 +1,12 @@
-We welcome feedback and input from all of our stakeholders and followers. When making an request, whether it is for a [brand new component](#), alerting us to a bug, or for an improvement to our toolkit or website, we require details about your request. All issues will be assessed by our team. Please illustrate your reasoning and demonstrate the need to helps us when reviewing your request.
+We welcome feedback and input from all of our stakeholders and followers. When making an request, whether it is for a [brand new component](#component-request), [alerting us to a bug](#bug-report), or for an [improvement to our toolkit or website](#feature-request), we require details about your request. All issues will be assessed by our team. Please illustrate your reasoning and demonstrate the need to helps us when reviewing your request.
 
+Please see below for more details.
  
 ----
 
 # COMPONENT REQUEST
+
+> When requesting a brand new component or enhancement to an existing component, please include sketches, wireframes, and detailed descriptions as required to explain the need and use cases.
 
 <!--
 Before opening:
@@ -154,4 +157,3 @@ A clear and concise description of any alternative solutions or features you've 
 
 **Additional context**
 Add any other context or screenshots about the feature request here.
-
