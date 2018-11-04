@@ -65,6 +65,9 @@ Feature requests must include:
 
 # BUG REPORT
 
+#### We do make mistakes and appreciate when our users let us know. If you find a typo or a bug in the library, please include links and screenshots to illustrate the problem. Information about your system and browser are also valuable. 
+
+
 <!-- Feel free to remove sections that aren't relevant.
 
 Before opening:
@@ -120,6 +123,8 @@ Add any other context about the problem here.
 ----
 
 # FEATURE REQUEST
+
+#### If you have an idea on how we can improve the experience of using and learning about Fiori Fundamentals, we welcome your input. Be specific and include links and screenshots to help us understand your request.
 
 <!-- Feel free to remove sections that aren't relevant.
 
