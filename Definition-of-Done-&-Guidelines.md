@@ -96,9 +96,8 @@
 # Documentation 
 
 * Usage
-* States
-* Modifiers 
-* Layout
+* Structure
+* Modifiers / States
 * Responsiveness 
 * Behaviour and Interaction
 * Resources 
