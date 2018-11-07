@@ -22,8 +22,8 @@ Last updated
 |--|--|--|--|--|--|--|--|
 | **Colors ✔️** | ⚠️ | core | 1.3 |  | [Default](https://zpl.io/2ZzGpJE) | [➔](http://localhost:3030/pages/styles) [#881](https://github.com/SAP/fundamental/issues/881) | [➔](http://localhost:4000/foundation/colors.html) |
 | **Grid** | ⚠️ | layout | 1.3 |  |  | [➔](http://localhost:3030/pages/grid) [#906](https://github.com/SAP/fundamental/issues/906) | [➔](http://localhost:4000/foundation/grid.html) [#801](https://github.com/SAP/fundamental/issues/801) |
-| **Spacing ✔️** |  | core | 1.3 |  |  | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/spacing.html) |
-| **Type ✔️** |  | core | 1.3 |  |  | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/type.html) |
+| **Spacing ✔️** |  | core | 1.3 |  | [Default](https://app.zeplin.io/project/5b169f030f5e5e5d1255fe46/screen/5bbe4c87796c0d0aec0125aa) | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/spacing.html) |
+| **Type ✔️** |  | core | 1.3 |  | [Default](https://app.zeplin.io/project/5b169f030f5e5e5d1255fe46/screen/5bbe4c3e7265930a07838937) | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/type.html) |
 | **Breakpoints ✔️** |  | core | 1.3 |  | |  | [➔](https://sap.github.io/fundamental/foundation/grid.html) |
 | **Themes** |  |  |  |  |  | |  |
 | **Contexts** |  |  |  |  |  | |  | |
@@ -48,15 +48,15 @@ Last updated
 ## shell
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
 |--|--|--|--|--|--|--|--|
-| **Shell** |  | shell |  |  |  | [➔](http://localhost:3030/pages/app)/[➔](http://localhost:3030)/[➔](http://localhost:3030/pages/alert-placement) | |
-| **Shellbar** | ⚠️ | shell |  |  |  | [➔](http://localhost:3030/shellbar) | |
-| **Action Bar** | ⚠️ | shell |  |  |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html)|
-| **Product Menu** |  |  |  |  |  | [➔](http://localhost:3030/product-menu) |  |
-| **Product Switcher** |  |  |  |  |  |  [➔](http://localhost:3030/product-switcher)|  |
-| **Shellbar Collapse** |  |  |  |  |  |  [➔](http://localhost:3030/shellbar-collapse)|  |
-| **Shellbar Search** |  |  |  |  |  |  [➔](http://localhost:3030/shellbar-search)|  |
-| **Shellbar Title Menu** |  |  |  |  |  |  [➔](http://localhost:3030/shellbar-title-menu)|  |
-| **User Menu** |  |  |  |  |  | [➔](http://localhost:3030/user-menu) |  |
+| **Shell** | ❕ | shell |  |  |  | [➔](http://localhost:3030/pages/app)/[➔](http://localhost:3030)/[➔](http://localhost:3030/pages/alert-placement) | |
+| **Shellbar** | ⚠️ | shell |  |  | [Default](https://app.zeplin.io/project/5a8c458b6e231fc65bddbdfb/dashboard?seid=5ab90e14c988da947304b944) | [➔](http://localhost:3030/shellbar) | |
+| **Action Bar** | ⚠️❕ | shell |  |  |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html)|
+| **Product Menu** | ❕ |  |  |  |  | [➔](http://localhost:3030/product-menu) |  |
+| **Product Switcher** | ❕ |  |  |  |  |  [➔](http://localhost:3030/product-switcher)|  |
+| **Shellbar Collapse** | ❕ |  |  |  |  |  [➔](http://localhost:3030/shellbar-collapse)|  |
+| **Shellbar Search** | ❕ |  |  |  |  |  [➔](http://localhost:3030/shellbar-search)|  |
+| **Shellbar Title Menu** | ❕ |  |  |  |  |  [➔](http://localhost:3030/shellbar-title-menu)|  |
+| **User Menu** | ❕ |  |  |  |  | [➔](http://localhost:3030/user-menu) |  |
 | **Navigation** | ❕ | shell |  |  |  | [➔](http://localhost:3030/side-nav) | [➔](https://sap.github.io/fundamental/components/side-navigation.html) |
 | **Global Navigation** | ❌ | shell |  |  |  | [➔](http://localhost:3030/global-nav) | [➔](https://sap.github.io/fundamental/layouts/global-navigation.html) |
 | **Mega Menu** | ❌ | shell |  |  |  | [➔](http://localhost:3030/mega-menu) | [➔](https://sap.github.io/fundamental/components/mega-menu.html) |
