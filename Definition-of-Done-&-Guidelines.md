@@ -1,6 +1,6 @@
 ## High-Level DoD of a Component 
 
-- [ ] Component UX and Design 
+- [ ] UX and Design inline with DDB workstreams 
 - [ ] Code Complete 
 - [ ] Tested 
 - [ ] Documented 
