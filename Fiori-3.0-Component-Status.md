@@ -71,7 +71,7 @@ Last updated
 | **Calendar** | ❕ |  |  |  | [#928](https://github.com/SAP/fundamental/issues/928) | [➔](http://localhost:3030/calendar) | [➔](https://sap.github.io/fundamental/components/calendar.html) |
 | **Contextual Menu** | ⬇️ |  |  |  |  | [➔](http://localhost:3030/contextual-menu) | [➔](https://sap.github.io/fundamental/components/contextual-menu.html) |
 | **Dropdown** | ❕ |  |  |  | [#929](https://github.com/SAP/fundamental/issues/929) | [➔](http://localhost:3030/dropdown) | [➔](https://sap.github.io/fundamental/components/dropdown.html) |
-| **Image** |  |  |  |  |  | [➔](http://localhost:3030/image) | [➔](https://sap.github.io/fundamental/components/image.html) |
+| **Image** | ❕ |  |  |  | [#924](https://github.com/SAP/fundamental/issues/924) | [➔](http://localhost:3030/image) | [➔](https://sap.github.io/fundamental/components/image.html) |
 | **Inline Help** | ❕ |  |  |  |  | [➔](http://localhost:3030/inline-help) | [➔](https://sap.github.io/fundamental/components/inline-help.html) |
 | **List Group** |  |  |  |  |  | [➔](http://localhost:3030/list-group) | [➔](https://sap.github.io/fundamental/components/list-group.html) |
 | **Link** |  |  |  |  |  | [➔](http://localhost:3030/link) | [➔](https://sap.github.io/fundamental/components/link.html) |
