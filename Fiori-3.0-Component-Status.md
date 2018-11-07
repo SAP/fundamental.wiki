@@ -78,7 +78,7 @@ Last updated
 | **Loading Spinner** | ❕ |  |  |  | [#933](https://github.com/SAP/fundamental/issues/933) | [➔](http://localhost:3030/spinner) | [➔](https://sap.github.io/fundamental/components/loading-spinner.html) |
 | **Menu** | ❕ |  |  |  | [#934](https://github.com/SAP/fundamental/issues/934) | [➔](http://localhost:3030/menu) | [➔](https://sap.github.io/fundamental/components/menu.html) |
 | **Modal** | ⚠️❕ |  |  |  | [#935](https://github.com/SAP/fundamental/issues/935) | [➔](http://localhost:3030/modal) | [➔](https://sap.github.io/fundamental/components/modal.html) |
-| **Navigation** |  |  |  |  |  | [➔](http://localhost:3030/nav) |  |
+| **Navigation** | ⚠️❕ |  |  |  | [#936](https://github.com/SAP/fundamental/issues/936) | [➔](http://localhost:3030/nav) |  |
 | **Pagination** |  |  |  |  |  | [➔](http://localhost:3030/pagination) | [➔](https://sap.github.io/fundamental/components/pagination.html) |
 | **Popover** |  |  |  |  |  | [➔](http://localhost:3030/popover) | [➔](https://sap.github.io/fundamental/components/popover.html) |
 | **Table** |  |  |  |  |  | [➔](http://localhost:3030/table) | [➔](https://sap.github.io/fundamental/components/table.html) |
