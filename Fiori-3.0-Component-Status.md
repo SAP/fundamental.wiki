@@ -67,25 +67,25 @@ Last updated
 | **Identifiers/Avatars** | ⚠️ |  |  |  | [#924](https://github.com/SAP/fundamental/issues/924) | [➔](http://localhost:3030/identifier) | [➔](https://sap.github.io/fundamental/components/identifier.html) |
 | **Button** | ⚠️ |  |  |  | [#751](https://github.com/SAP/fundamental/issues/751) [#925](https://github.com/SAP/fundamental/issues/925) | [➔](http://localhost:3030/button)  | [➔](http://localhost:3030/button)/[➔](http://localhost:3030/button-group) | [➔](https://sap.github.io/fundamental/components/button.html) |
 | **Labels** | ⚠️ |  |  |  | [#926](https://github.com/SAP/fundamental/issues/926) | [➔](http://localhost:3030/badge)/[➔](http://localhost:3030/label)/[➔](http://localhost:3030/status-label) | [➔](https://sap.github.io/fundamental/components/badge-label-status.html) |
-| **Breadcrumb** | ❕ |  |  |  | [#927](https://github.com/SAP/fundamental/issues/927) | [➔](http://localhost:3030/breadcrumb) | [➔](https://sap.github.io/fundamental/components/breadcrumb.html) |
-| **Calendar** | ❕ |  |  |  | [#928](https://github.com/SAP/fundamental/issues/928) | [➔](http://localhost:3030/calendar) | [➔](https://sap.github.io/fundamental/components/calendar.html) |
+| **Breadcrumb** | ⚠️❕ |  |  |  | [#927](https://github.com/SAP/fundamental/issues/927) | [➔](http://localhost:3030/breadcrumb) | [➔](https://sap.github.io/fundamental/components/breadcrumb.html) |
+| **Calendar** | ⚠️❕ |  |  |  | [#928](https://github.com/SAP/fundamental/issues/928) | [➔](http://localhost:3030/calendar) | [➔](https://sap.github.io/fundamental/components/calendar.html) |
 | **Contextual Menu** | ⬇️ |  |  |  |  | [➔](http://localhost:3030/contextual-menu) | [➔](https://sap.github.io/fundamental/components/contextual-menu.html) |
-| **Dropdown** | ❕ |  |  |  | [#929](https://github.com/SAP/fundamental/issues/929) | [➔](http://localhost:3030/dropdown) | [➔](https://sap.github.io/fundamental/components/dropdown.html) |
+| **Dropdown** | ⚠️❕ |  |  |  | [#929](https://github.com/SAP/fundamental/issues/929) | [➔](http://localhost:3030/dropdown) | [➔](https://sap.github.io/fundamental/components/dropdown.html) |
 | **Image** | ❕ |  |  |  | [#924](https://github.com/SAP/fundamental/issues/924) | [➔](http://localhost:3030/image) | [➔](https://sap.github.io/fundamental/components/image.html) |
 | **Inline Help** | ❕ |  |  |  | [#930](https://github.com/SAP/fundamental/issues/930) | [➔](http://localhost:3030/inline-help) | [➔](https://sap.github.io/fundamental/components/inline-help.html) |
 | **List Group** | ⚠️ |  |  |  | [#931](https://github.com/SAP/fundamental/issues/931) | [➔](http://localhost:3030/list-group) | [➔](https://sap.github.io/fundamental/components/list-group.html) |
 | **Link** | ⚠️ |  |  |  | [#932](https://github.com/SAP/fundamental/issues/932) | [➔](http://localhost:3030/link) | [➔](https://sap.github.io/fundamental/components/link.html) |
-| **Loading Spinner** | ❕ |  |  |  | [#933](https://github.com/SAP/fundamental/issues/933) | [➔](http://localhost:3030/spinner) | [➔](https://sap.github.io/fundamental/components/loading-spinner.html) |
-| **Menu** | ❕ |  |  |  | [#934](https://github.com/SAP/fundamental/issues/934) | [➔](http://localhost:3030/menu) | [➔](https://sap.github.io/fundamental/components/menu.html) |
+| **Loading Spinner** | ⚠️❕ |  |  |  | [#933](https://github.com/SAP/fundamental/issues/933) | [➔](http://localhost:3030/spinner) | [➔](https://sap.github.io/fundamental/components/loading-spinner.html) |
+| **Menu** | ⚠️❕ |  |  |  | [#934](https://github.com/SAP/fundamental/issues/934) | [➔](http://localhost:3030/menu) | [➔](https://sap.github.io/fundamental/components/menu.html) |
 | **Modal** | ⚠️❕ |  |  |  | [#935](https://github.com/SAP/fundamental/issues/935) | [➔](http://localhost:3030/modal) | [➔](https://sap.github.io/fundamental/components/modal.html) |
 | **Navigation** | ⚠️❕ |  |  |  | [#936](https://github.com/SAP/fundamental/issues/936) | [➔](http://localhost:3030/nav) |  |
 | **Pagination** | ⚠️ |  |  |  | [#937](https://github.com/SAP/fundamental/issues/937) | [➔](http://localhost:3030/pagination) | [➔](https://sap.github.io/fundamental/components/pagination.html) |
 | **Popover** | ⚠️ |  |  |  | [#938](https://github.com/SAP/fundamental/issues/938) | [➔](http://localhost:3030/popover) | [➔](https://sap.github.io/fundamental/components/popover.html) |
-| **Table** | ❕ |  |  |  | [#939](https://github.com/SAP/fundamental/issues/939) | [➔](http://localhost:3030/table) | [➔](https://sap.github.io/fundamental/components/table.html) |
+| **Table** | ❕⚠️ |  |  |  | [#939](https://github.com/SAP/fundamental/issues/939) | [➔](http://localhost:3030/table) | [➔](https://sap.github.io/fundamental/components/table.html) |
 | **Tabs** | ⚠️ |  |  |  | [#940](https://github.com/SAP/fundamental/issues/940) | [➔](http://localhost:3030/tabs) | [➔](https://sap.github.io/fundamental/components/tabs.html) |
 | **Tile** | ❕⚠️ |  |  |  | [#931](https://github.com/SAP/fundamental/issues/931) | [➔](http://localhost:3030/tile)/[➔](http://localhost:3030/product-tile) | [➔](https://sap.github.io/fundamental/components/tile.html) |
-| **Time** | ⚠️ |  |  |  |  | [➔](http://localhost:3030/time) | [➔](https://sap.github.io/fundamental/components/time.html) |
-| **Tree** |  |  |  |  |  | [➔](http://localhost:3030/tree) | [➔](https://sap.github.io/fundamental/components/tree.html) |
+| **Time** | ⚠️❕ |  |  |  | [#931](https://github.com/SAP/fundamental/issues/931) | [➔](http://localhost:3030/time) | [➔](https://sap.github.io/fundamental/components/time.html) |
+| **Tree** | ⚠️ |  |  |  |  | [➔](http://localhost:3030/tree) | [➔](https://sap.github.io/fundamental/components/tree.html) |
 | **Token** | ⚠️ |  |  |  |  | [➔](http://localhost:3030/token) | [➔](https://sap.github.io/fundamental/components/token.html) |
 
 
