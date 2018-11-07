@@ -65,9 +65,9 @@ Last updated
 |--|--|--|--|--|--|--|--|
 | **Alert** | ⚠️ |  |  |  | [#923](https://github.com/SAP/fundamental/issues/923) | [➔](http://localhost:3030/alert) | [➔](https://sap.github.io/fundamental/components/alert.html) |
 | **Identifiers/Avatars** | ⚠️ |  |  |  | [#924](https://github.com/SAP/fundamental/issues/924) | [➔](http://localhost:3030/identifier) | [➔](https://sap.github.io/fundamental/components/identifier.html) |
-| **Button** | ⚠️ |  |  |  | [#751](https://github.com/SAP/fundamental/issues/751) | [➔](http://localhost:3030/button)/[➔](http://localhost:3030/button-group) | [➔](https://sap.github.io/fundamental/components/button.html) |
-| **Labels** |  |  |  |  |  | [➔](http://localhost:3030/badge)/[➔](http://localhost:3030/label)/[➔](http://localhost:3030/status-label) | [➔](https://sap.github.io/fundamental/components/badge-label-status.html) |
-| **Breadcrumb** | ❕ |  |  |  |  | [➔](http://localhost:3030/breadcrumb) | [➔](https://sap.github.io/fundamental/components/breadcrumb.html) |
+| **Button** | ⚠️ |  |  |  | [#751](https://github.com/SAP/fundamental/issues/751) [#925](https://github.com/SAP/fundamental/issues/925) | [➔](http://localhost:3030/button)  | [➔](http://localhost:3030/button)/[➔](http://localhost:3030/button-group) | [➔](https://sap.github.io/fundamental/components/button.html) |
+| **Labels** | ⚠️ |  |  |  | [#926](https://github.com/SAP/fundamental/issues/924) | [➔](http://localhost:3030/badge)/[➔](http://localhost:3030/label)/[➔](http://localhost:3030/status-label) | [➔](https://sap.github.io/fundamental/components/badge-label-status.html) |
+| **Breadcrumb** | ❕ |  |  |  | [#927](https://github.com/SAP/fundamental/issues/927) | [➔](http://localhost:3030/breadcrumb) | [➔](https://sap.github.io/fundamental/components/breadcrumb.html) |
 | **Calendar** | ❕ |  |  |  |  | [➔](http://localhost:3030/calendar) | [➔](https://sap.github.io/fundamental/components/calendar.html) |
 | **Contextual Menu** | ⬇️ |  |  |  |  | [➔](http://localhost:3030/contextual-menu) | [➔](https://sap.github.io/fundamental/components/contextual-menu.html) |
 | **Dropdown** |  |  |  |  |  | [➔](http://localhost:3030/dropdown) | [➔](https://sap.github.io/fundamental/components/dropdown.html) |
