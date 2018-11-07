@@ -49,13 +49,13 @@ Last updated
 |--|--|--|--|--|--|--|--|
 | **Shell** |  | shell |  |  |  | [➔](http://localhost:3030/pages/app)/[➔](http://localhost:3030)/[➔](http://localhost:3030/pages/alert-placement) | |
 | **Shellbar** | ⚠️ | shell |  |  |  | [➔](http://localhost:3030/shellbar) | |
-| **Action Bar** | ⚠️ | shell |  |  |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html)|
-| **Product Menu** |  |  |  |  |  | [➔](http://localhost:3030/product-menu) |  |
-| **Product Switcher** |  |  |  |  |  |  [➔](http://localhost:3030/product-switcher)|  |
-| **Shellbar Collapse** |  |  |  |  |  |  [➔](http://localhost:3030/shellbar-collapse)|  |
-| **Shellbar Search** |  |  |  |  |  |  [➔](http://localhost:3030/shellbar-search)|  |
-| **Shellbar Title Menu** |  |  |  |  |  |  [➔](http://localhost:3030/shellbar-title-menu)|  |
-| **User Menu** |  |  |  |  |  | [➔](http://localhost:3030/user-menu) |  |
+| **Action Bar** | ⚠️❕ | shell |  |  |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html)|
+| **Product Menu** | ❕ |  |  |  |  | [➔](http://localhost:3030/product-menu) |  |
+| **Product Switcher** | ❕ |  |  |  |  |  [➔](http://localhost:3030/product-switcher)|  |
+| **Shellbar Collapse** | ❕ |  |  |  |  |  [➔](http://localhost:3030/shellbar-collapse)|  |
+| **Shellbar Search** | ❕ |  |  |  |  |  [➔](http://localhost:3030/shellbar-search)|  |
+| **Shellbar Title Menu** | ❕ |  |  |  |  |  [➔](http://localhost:3030/shellbar-title-menu)|  |
+| **User Menu** | ❕ |  |  |  |  | [➔](http://localhost:3030/user-menu) |  |
 | **Navigation** | ❕ | shell |  |  |  | [➔](http://localhost:3030/side-nav) | [➔](https://sap.github.io/fundamental/components/side-navigation.html) |
 | **Global Navigation** | ❌ | shell |  |  |  | [➔](http://localhost:3030/global-nav) | [➔](https://sap.github.io/fundamental/layouts/global-navigation.html) |
 | **Mega Menu** | ❌ | shell |  |  |  | [➔](http://localhost:3030/mega-menu) | [➔](https://sap.github.io/fundamental/components/mega-menu.html) |
