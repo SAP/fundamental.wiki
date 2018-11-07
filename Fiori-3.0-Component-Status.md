@@ -84,7 +84,7 @@ Last updated
 | **Table** | ❕⚠️ |  |  |  | [#939](https://github.com/SAP/fundamental/issues/939) | [➔](http://localhost:3030/table) | [➔](https://sap.github.io/fundamental/components/table.html) |
 | **Tabs** | ⚠️ |  |  |  | [#940](https://github.com/SAP/fundamental/issues/940) | [➔](http://localhost:3030/tabs) | [➔](https://sap.github.io/fundamental/components/tabs.html) |
 | **Tile** | ❕⚠️ |  |  |  | [#931](https://github.com/SAP/fundamental/issues/931) | [➔](http://localhost:3030/tile)/[➔](http://localhost:3030/product-tile) | [➔](https://sap.github.io/fundamental/components/tile.html) |
-| **Time** | ⚠️❕ |  |  |  | [#931](https://github.com/SAP/fundamental/issues/931) | [➔](http://localhost:3030/time) | [➔](https://sap.github.io/fundamental/components/time.html) |
+| **Time** | ⚠️❕ |  |  |  | [#941](https://github.com/SAP/fundamental/issues/941) | [➔](http://localhost:3030/time) | [➔](https://sap.github.io/fundamental/components/time.html) |
 | **Tree** | ⚠️ |  |  |  |  | [➔](http://localhost:3030/tree) | [➔](https://sap.github.io/fundamental/components/tree.html) |
 | **Token** | ⚠️ |  |  |  |  | [➔](http://localhost:3030/token) | [➔](https://sap.github.io/fundamental/components/token.html) |
 
