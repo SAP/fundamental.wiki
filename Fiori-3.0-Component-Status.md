@@ -63,8 +63,8 @@ Last updated
 ## components
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
 |--|--|--|--|--|--|--|--|
-| **Alert** |  |  |  |  | [#923](https://github.com/SAP/fundamental/issues/923) | [➔](http://localhost:3030/alert) | [➔](https://sap.github.io/fundamental/components/alert.html) |
-| **Identifiers/Avatars** |  |  |  |  | [#924](https://github.com/SAP/fundamental/issues/924) | [➔](http://localhost:3030/identifier) | [➔](https://sap.github.io/fundamental/components/identifier.html) |
+| **Alert** | ⚠️ |  |  |  | [#923](https://github.com/SAP/fundamental/issues/923) | [➔](http://localhost:3030/alert) | [➔](https://sap.github.io/fundamental/components/alert.html) |
+| **Identifiers/Avatars** | ⚠️ |  |  |  | [#924](https://github.com/SAP/fundamental/issues/924) | [➔](http://localhost:3030/identifier) | [➔](https://sap.github.io/fundamental/components/identifier.html) |
 | **Button** | ⚠️ |  |  |  | [#751](https://github.com/SAP/fundamental/issues/751) | [➔](http://localhost:3030/button)/[➔](http://localhost:3030/button-group) | [➔](https://sap.github.io/fundamental/components/button.html) |
 | **Labels** |  |  |  |  |  | [➔](http://localhost:3030/badge)/[➔](http://localhost:3030/label)/[➔](http://localhost:3030/status-label) | [➔](https://sap.github.io/fundamental/components/badge-label-status.html) |
 | **Breadcrumb** | ❕ |  |  |  |  | [➔](http://localhost:3030/breadcrumb) | [➔](https://sap.github.io/fundamental/components/breadcrumb.html) |
