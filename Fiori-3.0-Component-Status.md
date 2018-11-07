@@ -75,7 +75,7 @@ Last updated
 | **Inline Help** | ❕ |  |  |  | [#930](https://github.com/SAP/fundamental/issues/930) | [➔](http://localhost:3030/inline-help) | [➔](https://sap.github.io/fundamental/components/inline-help.html) |
 | **List Group** | ⚠️ |  |  |  | [#931](https://github.com/SAP/fundamental/issues/931) | [➔](http://localhost:3030/list-group) | [➔](https://sap.github.io/fundamental/components/list-group.html) |
 | **Link** | ⚠️ |  |  |  | [#932](https://github.com/SAP/fundamental/issues/932) | [➔](http://localhost:3030/link) | [➔](https://sap.github.io/fundamental/components/link.html) |
-| **Loading Spinner** | ❕ |  |  |  |  | [➔](http://localhost:3030/spinner) | [➔](https://sap.github.io/fundamental/components/loading-spinner.html) |
+| **Loading Spinner** | ❕ |  |  |  | [#933](https://github.com/SAP/fundamental/issues/933) | [➔](http://localhost:3030/spinner) | [➔](https://sap.github.io/fundamental/components/loading-spinner.html) |
 | **Menu** |  |  |  |  |  | [➔](http://localhost:3030/menu) | [➔](https://sap.github.io/fundamental/components/menu.html) |
 | **Modal** |  |  |  |  |  | [➔](http://localhost:3030/modal) | [➔](https://sap.github.io/fundamental/components/modal.html) |
 | **Navigation** |  |  |  |  |  | [➔](http://localhost:3030/nav) |  |
