@@ -80,7 +80,7 @@ Last updated
 | **Modal** | ⚠️❕ |  |  |  | [#935](https://github.com/SAP/fundamental/issues/935) | [➔](http://localhost:3030/modal) | [➔](https://sap.github.io/fundamental/components/modal.html) |
 | **Navigation** | ⚠️❕ |  |  |  | [#936](https://github.com/SAP/fundamental/issues/936) | [➔](http://localhost:3030/nav) |  |
 | **Pagination** | ⚠️ |  |  |  | [#937](https://github.com/SAP/fundamental/issues/937) | [➔](http://localhost:3030/pagination) | [➔](https://sap.github.io/fundamental/components/pagination.html) |
-| **Popover** |  |  |  |  |  | [➔](http://localhost:3030/popover) | [➔](https://sap.github.io/fundamental/components/popover.html) |
+| **Popover** | ⚠️ |  |  |  | [#938](https://github.com/SAP/fundamental/issues/938) | [➔](http://localhost:3030/popover) | [➔](https://sap.github.io/fundamental/components/popover.html) |
 | **Table** |  |  |  |  |  | [➔](http://localhost:3030/table) | [➔](https://sap.github.io/fundamental/components/table.html) |
 | **Tabs** |  |  |  |  |  | [➔](http://localhost:3030/tabs) | [➔](https://sap.github.io/fundamental/components/tabs.html) |
 | **Tile** | ❕ |  |  |  |  | [➔](http://localhost:3030/tile)/[➔](http://localhost:3030/product-tile) | [➔](https://sap.github.io/fundamental/components/tile.html) |
