@@ -1,11 +1,12 @@
 ## Tracking of progress toward Fiori 3.0 adoption
 
-##### Status
+##### Legend
 - ✅  Full adoption
 - ⚠️  Requires work
 - ❕  Lacks Fiori 3.0 guidelines
 - ⬇️  Consider deprecating
 - ❌  Deprecated
+- ✔️  MVS Phase 1
 
 ##### Package
 Suggestion for meta-package modularization
@@ -19,11 +20,11 @@ Last updated
 
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
 |--|--|--|--|--|--|--|--|
-| **Colors** | ⚠️ | core | 1.3 |  | [Default](https://zpl.io/2ZzGpJE) | [➔](http://localhost:3030/pages/styles) [#881](https://github.com/SAP/fundamental/issues/881) | [➔](http://localhost:4000/foundation/colors.html) |
+| **Colors ✔️** | ⚠️ | core | 1.3 |  | [Default](https://zpl.io/2ZzGpJE) | [➔](http://localhost:3030/pages/styles) [#881](https://github.com/SAP/fundamental/issues/881) | [➔](http://localhost:4000/foundation/colors.html) |
 | **Grid** | ⚠️ | layout | 1.3 |  |  | [➔](http://localhost:3030/pages/grid) [#906](https://github.com/SAP/fundamental/issues/906) | [➔](http://localhost:4000/foundation/grid.html) [#801](https://github.com/SAP/fundamental/issues/801) |
-| **Spacing** |  | core | 1.3 |  |  | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/spacing.html) |
-| **Type** |  | core | 1.3 |  |  | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/type.html) |
-| **Breakpoints** |  | core | 1.3 |  | |  | [➔](https://sap.github.io/fundamental/foundation/grid.html) |
+| **Spacing ✔️** |  | core | 1.3 |  |  | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/spacing.html) |
+| **Type ✔️** |  | core | 1.3 |  |  | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/type.html) |
+| **Breakpoints ✔️** |  | core | 1.3 |  | |  | [➔](https://sap.github.io/fundamental/foundation/grid.html) |
 | **Themes** |  |  |  |  |  | |  |
 | **Contexts** |  |  |  |  |  | |  | |
 
@@ -65,7 +66,7 @@ Last updated
 |--|--|--|--|--|--|--|--|
 | **Alert** |  |  |  |  |  | [➔](http://localhost:3030/alert) | [➔](https://sap.github.io/fundamental/components/alert.html) |
 | **Identifiers/Avatars** |  |  |  |  |  | [➔](http://localhost:3030/identifier) | [➔](https://sap.github.io/fundamental/components/identifier.html) |
-| **Button** | ⚠️ |  |  |  | [#751](https://github.com/SAP/fundamental/issues/751) | [➔](http://localhost:3030/button)/[➔](http://localhost:3030/button-group) | [➔](https://sap.github.io/fundamental/components/button.html) |
+| **Button ✔️** | ⚠️ |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EXmyMNPINx1AoODtQL3z6i4BibGP4rS1rLZrin-WH-Y_CA?e=l7BwLM) | [#751](https://github.com/SAP/fundamental/issues/751) | [➔](http://localhost:3030/button)/[➔](http://localhost:3030/button-group) [#794](https://github.com/SAP/fundamental/issues/794) | [➔](https://sap.github.io/fundamental/components/button.html) [#840](https://github.com/SAP/fundamental/issues/840) [#818](https://github.com/SAP/fundamental/issues/818)|
 | **Labels** |  |  |  |  |  | [➔](http://localhost:3030/badge)/[➔](http://localhost:3030/label)/[➔](http://localhost:3030/status-label) | [➔](https://sap.github.io/fundamental/components/badge-label-status.html) |
 | **Breadcrumb** | ❕ |  |  |  |  | [➔](http://localhost:3030/breadcrumb) | [➔](https://sap.github.io/fundamental/components/breadcrumb.html) |
 | **Calendar** | ❕ |  |  |  |  | [➔](http://localhost:3030/calendar) | [➔](https://sap.github.io/fundamental/components/calendar.html) |
@@ -74,10 +75,10 @@ Last updated
 | **Image** |  |  |  |  |  | [➔](http://localhost:3030/image) | [➔](https://sap.github.io/fundamental/components/image.html) |
 | **Inline Help** | ❕ |  |  |  |  | [➔](http://localhost:3030/inline-help) | [➔](https://sap.github.io/fundamental/components/inline-help.html) |
 | **List Group** |  |  |  |  |  | [➔](http://localhost:3030/list-group) | [➔](https://sap.github.io/fundamental/components/list-group.html) |
-| **Link** |  |  |  |  |  | [➔](http://localhost:3030/link) | [➔](https://sap.github.io/fundamental/components/link.html) |
+| **Link ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EfiZS-2Kjl1LptC6jUWNnVoBn1vhJLxrOL0_494JkDhD0g?e=Ym3SNt) |  | [➔](http://localhost:3030/link) | [➔](https://sap.github.io/fundamental/components/link.html) |
 | **Loading Spinner** | ❕ |  |  |  |  | [➔](http://localhost:3030/spinner) | [➔](https://sap.github.io/fundamental/components/loading-spinner.html) |
 | **Menu** |  |  |  |  |  | [➔](http://localhost:3030/menu) | [➔](https://sap.github.io/fundamental/components/menu.html) |
-| **Modal** |  |  |  |  |  | [➔](http://localhost:3030/modal) | [➔](https://sap.github.io/fundamental/components/modal.html) |
+| **Modal ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/ETBOKmQx5GpHusc4YadV3poBtsILJ2h0C_MA8KJKqHVrkQ?e=RZgVOM) |  | [➔](http://localhost:3030/modal) | [➔](https://sap.github.io/fundamental/components/modal.html) |
 | **Navigation** |  |  |  |  |  | [➔](http://localhost:3030/nav) |  |
 | **Pagination** |  |  |  |  |  | [➔](http://localhost:3030/pagination) | [➔](https://sap.github.io/fundamental/components/pagination.html) |
 | **Popover** |  |  |  |  |  | [➔](http://localhost:3030/popover) | [➔](https://sap.github.io/fundamental/components/popover.html) |
@@ -92,19 +93,20 @@ Last updated
 ## forms
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
 |--|--|--|--|--|--|--|--|
-| **Checkbox** |  |  |  |  |  | [➔](http://localhost:3030/checkbox) | |
-| **Input** |  |  |  |  |  | [➔](http://localhost:3030/input) | |
-| **Radio** |  |  |  |  |  | [➔](http://localhost:3030/radio) | |
-| **Select** |  |  |  |  |  | [➔]() | |
-| **Textarea** |  |  |  |  |  | [➔]() | |
+| **Label ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EWtf_4E9lqdCj7abnS4ki2sByi4CYTSHhvUtRl_GCWNp0Q?e=VTRiE5) |  |  | |
+| **Checkbox ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EfiZS-2Kjl1LptC6jUWNnVoBn1vhJLxrOL0_494JkDhD0g?e=Ym3SNt) |  | [➔](http://localhost:3030/checkbox) | |
+| **Input ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/input) | |
+| **Radio ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQK-aNYPTgtHs04eC1mBR1EBwPTF4fFyr54uUI8T8Q-jZA?e=keWjtQ) |  | [➔](http://localhost:3030/radio) [#778](https://github.com/SAP/fundamental/issues/778) |  |
+| **Select ✔️** |  |  |  |  |  |  | |
+| **Textarea ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EdwXOgI0lZtJvvb6le-t3MsBr0qKbvdmPefH10yJ3JWCdA?e=megSPi)  |  |  | |
 | **Formset** |  | forms |  |  |  | [➔](http://localhost:3030/form) | [➔](https://sap.github.io/fundamental/components/form.html) |
-| **Combobox Input** |  | forms |  |  |  | [➔](http://localhost:3030/combobox-input) | [➔](https://sap.github.io/fundamental/components/combobox-input.html) |
-| **Date Picker** |  | forms |  |  |  | [➔](http://localhost:3030/date-picker) | [➔](https://sap.github.io/fundamental/components/date-picker.html) |
+| **Combobox Input ✔️** |  | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/combobox-input) | [➔](https://sap.github.io/fundamental/components/combobox-input.html) |
+| **Date Picker ✔️** |  | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/date-picker) | [➔](https://sap.github.io/fundamental/components/date-picker.html) |
 | **Input Group** |  | forms |  |  |  | [➔](http://localhost:3030/input-group) | [➔](https://sap.github.io/fundamental/components/input-group.html) |
 | **Localization Editor** |  | forms |  |  |  | [➔](http://localhost:3030/localization-editor) | [➔](https://sap.github.io/fundamental/components/localization-editor.html) |
-| **Multi Input** |  | forms |  |  | [#760](https://github.com/SAP/fundamental/issues/760) | [➔](http://localhost:3030/multi-input) | [➔](https://sap.github.io/fundamental/components/multi-input.html) |
-| **Search Input** |  | forms |  |  |  | [➔](http://localhost:3030/search-input) | [➔](https://sap.github.io/fundamental/components/search-input.html) |
-| **Time Picker** |  | forms |  |  |  | [➔](http://localhost:3030/time-picker) | [➔](https://sap.github.io/fundamental/components/time-picker.html) |
+| **Multi Input ✔️** |  | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) | [#760](https://github.com/SAP/fundamental/issues/760) | [➔](http://localhost:3030/multi-input) | [➔](https://sap.github.io/fundamental/components/multi-input.html) |
+| **Search Input ✔️** |  | forms |  |  |  | [➔](http://localhost:3030/search-input) | [➔](https://sap.github.io/fundamental/components/search-input.html) |
+| **Time Picker ✔️** |  | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/time-picker) | [➔](https://sap.github.io/fundamental/components/time-picker.html) |
 | **Toggle** |  | forms |  |  |  | [➔](http://localhost:3030/toggle) | [➔](https://sap.github.io/fundamental/components/toggle.html) |
 
 
