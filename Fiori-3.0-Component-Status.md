@@ -48,7 +48,7 @@ Last updated
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
 |--|--|--|--|--|--|--|--|
 | **Shell** |  | shell |  |  |  | [➔](http://localhost:3030/pages/app)/[➔](http://localhost:3030)/[➔](http://localhost:3030/pages/alert-placement) | |
-| **Shellbar** | ⚠️ | shell |  |  |  | [➔](http://localhost:3030/shellbar) | |
+| **Shellbar** | ⚠️ | shell |  | [Default](https://app.zeplin.io/project/5a8c458b6e231fc65bddbdfb/dashboard?seid=5ab90e14c988da947304b944) |  | [➔](http://localhost:3030/shellbar) | |
 | **Action Bar** | ⚠️❕ | shell |  |  |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html)|
 | **Product Menu** | ❕ |  |  |  |  | [➔](http://localhost:3030/product-menu) |  |
 | **Product Switcher** | ❕ |  |  |  |  |  [➔](http://localhost:3030/product-switcher)|  |
