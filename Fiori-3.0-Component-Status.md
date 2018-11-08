@@ -109,9 +109,9 @@ Last updated
 | **Input Group** | ⚠️❕ | forms |  |  | [#965](https://github.com/SAP/fundamental/issues/965) | [➔](http://localhost:3030/input-group) | [➔](https://sap.github.io/fundamental/components/input-group.html) |
 | **Localization Editor** | ⚠️❕ | forms |  |  | [#966](https://github.com/SAP/fundamental/issues/966) | [➔](http://localhost:3030/localization-editor) | [➔](https://sap.github.io/fundamental/components/localization-editor.html) |
 | **Multi Input ✔️** | ⚠️❕ | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) | [#760](https://github.com/SAP/fundamental/issues/760) | [➔](http://localhost:3030/multi-input) | [➔](https://sap.github.io/fundamental/components/multi-input.html) |
-| **Search Input ✔️** | ⚠️❕ | forms |  |  |  | [➔](http://localhost:3030/search-input) | [➔](https://sap.github.io/fundamental/components/search-input.html) |
-| **Time Picker ✔️** | ⚠️❕ | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/time-picker) | [➔](https://sap.github.io/fundamental/components/time-picker.html) |
-| **Toggle** | ⚠️ | forms |  |  |  | [➔](http://localhost:3030/toggle) | [➔](https://sap.github.io/fundamental/components/toggle.html) |
+| **Search Input ✔️** | ⚠️❕ | forms |  |  | [#967](https://github.com/SAP/fundamental/issues/967) | [➔](http://localhost:3030/search-input) | [➔](https://sap.github.io/fundamental/components/search-input.html) |
+| **Time Picker ✔️** | ⚠️❕ | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) | [#968](https://github.com/SAP/fundamental/issues/968) | [➔](http://localhost:3030/time-picker) | [➔](https://sap.github.io/fundamental/components/time-picker.html) |
+| **Toggle** | ⚠️ | forms |  |  | [#969](https://github.com/SAP/fundamental/issues/969) | [➔](http://localhost:3030/toggle) | [➔](https://sap.github.io/fundamental/components/toggle.html) |
 
 
 ## utilities
