@@ -98,7 +98,7 @@ Last updated
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
 |--|--|--|--|--|--|--|--|
 | **Label ✔️** | ⚠️ |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EWtf_4E9lqdCj7abnS4ki2sByi4CYTSHhvUtRl_GCWNp0Q?e=VTRiE5) | [#955](https://github.com/SAP/fundamental/issues/955) |  | |
-| **Checkbox ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EfiZS-2Kjl1LptC6jUWNnVoBn1vhJLxrOL0_494JkDhD0g?e=Ym3SNt) |  | [➔](http://localhost:3030/checkbox) | |
+| **Checkbox ✔️** | ⚠️ |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EfiZS-2Kjl1LptC6jUWNnVoBn1vhJLxrOL0_494JkDhD0g?e=Ym3SNt) | [#956](https://github.com/SAP/fundamental/issues/956) | [➔](http://localhost:3030/checkbox) | |
 | **Input ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/input) | |
 | **Radio ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQK-aNYPTgtHs04eC1mBR1EBwPTF4fFyr54uUI8T8Q-jZA?e=keWjtQ) |  | [➔](http://localhost:3030/radio) [#778](https://github.com/SAP/fundamental/issues/778) |  |
 | **Select ✔️** |  |  |  |  |  |  | |
