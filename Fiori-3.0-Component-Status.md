@@ -91,7 +91,7 @@ Last updated
 | **Tile** | ❕⚠️ |  |  |  | [#931](https://github.com/SAP/fundamental/issues/931) | [➔](http://localhost:3030/tile)/[➔](http://localhost:3030/product-tile) | [➔](https://sap.github.io/fundamental/components/tile.html) |
 | **Time** | ⚠️❕ |  |  |  | [#941](https://github.com/SAP/fundamental/issues/941) | [➔](http://localhost:3030/time) | [➔](https://sap.github.io/fundamental/components/time.html) |
 | **Tree** | ⚠️ |  |  |  | [#942](https://github.com/SAP/fundamental/issues/942) | [➔](http://localhost:3030/tree) | [➔](https://sap.github.io/fundamental/components/tree.html) |
-| **Token** | ⚠️ |  |  |  |  | [➔](http://localhost:3030/token) | [➔](https://sap.github.io/fundamental/components/token.html) |
+| **Token** | ⚠️ |  |  |  | [#952](https://github.com/SAP/fundamental/issues/952) | [➔](http://localhost:3030/token) | [➔](https://sap.github.io/fundamental/components/token.html) |
 
 
 ## forms
