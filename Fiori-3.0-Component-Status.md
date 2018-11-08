@@ -99,10 +99,10 @@ Last updated
 |--|--|--|--|--|--|--|--|
 | **Label ✔️** | ⚠️ |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EWtf_4E9lqdCj7abnS4ki2sByi4CYTSHhvUtRl_GCWNp0Q?e=VTRiE5) | [#955](https://github.com/SAP/fundamental/issues/955) |  | |
 | **Checkbox ✔️** | ⚠️ |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EfiZS-2Kjl1LptC6jUWNnVoBn1vhJLxrOL0_494JkDhD0g?e=Ym3SNt) | [#956](https://github.com/SAP/fundamental/issues/956) | [➔](http://localhost:3030/checkbox) | |
-| **Input ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/input) | |
-| **Radio ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQK-aNYPTgtHs04eC1mBR1EBwPTF4fFyr54uUI8T8Q-jZA?e=keWjtQ) |  | [➔](http://localhost:3030/radio) [#778](https://github.com/SAP/fundamental/issues/778) |  |
-| **Select ✔️** |  |  |  |  |  |  | |
-| **Textarea ✔️** |  |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EdwXOgI0lZtJvvb6le-t3MsBr0qKbvdmPefH10yJ3JWCdA?e=megSPi)  |  |  | |
+| **Input ✔️** | ⚠️ |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) | [#957](https://github.com/SAP/fundamental/issues/957) | [➔](http://localhost:3030/input) | |
+| **Radio ✔️** | ✅ |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQK-aNYPTgtHs04eC1mBR1EBwPTF4fFyr54uUI8T8Q-jZA?e=keWjtQ) | [#959](https://github.com/SAP/fundamental/issues/959) | [➔](http://localhost:3030/radio) [#778](https://github.com/SAP/fundamental/issues/778) |  |
+| **Select ✔️** | ⚠️ |  |  |  | [#960](https://github.com/SAP/fundamental/issues/960) |  | |
+| **Textarea ✔️** | ✅ |  |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EdwXOgI0lZtJvvb6le-t3MsBr0qKbvdmPefH10yJ3JWCdA?e=megSPi)  | [#960](https://github.com/SAP/fundamental/issues/960) |  | |
 | **Formset** |  | forms |  |  |  | [➔](http://localhost:3030/form) | [➔](https://sap.github.io/fundamental/components/form.html) |
 | **Combobox Input ✔️** |  | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/combobox-input) | [➔](https://sap.github.io/fundamental/components/combobox-input.html) |
 | **Date Picker ✔️** |  | forms |  | [➔](https://sap.sharepoint.com/:p:/t/FundamentalUI/EQrU7iIWS-FCoPrd7Fxjn44BpfwwLA2QZuHUtD8jXVz9zA?e=Kw0Q4D) |  | [➔](http://localhost:3030/date-picker) | [➔](https://sap.github.io/fundamental/components/date-picker.html) |
