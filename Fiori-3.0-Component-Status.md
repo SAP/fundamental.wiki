@@ -64,6 +64,7 @@ Last updated
 | **Navigation** | ❕ | shell |  |  |  | [➔](http://localhost:3030/side-nav) | [➔](https://sap.github.io/fundamental/components/side-navigation.html) |
 | **Global Navigation** | ❌ | shell |  |  |  | [➔](http://localhost:3030/global-nav) | [➔](https://sap.github.io/fundamental/layouts/global-navigation.html) |
 | **Mega Menu** | ❌ | shell |  |  |  | [➔](http://localhost:3030/mega-menu) | [➔](https://sap.github.io/fundamental/components/mega-menu.html) |
+| **Footer** |❕ | shell |  |  |  | [➔](http://localhost:3030/mega-menu) | [➔](https://sap.github.io/fundamental/components/mega-menu.html) |
 
 ## components
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
