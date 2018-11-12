@@ -54,7 +54,7 @@ Last updated
 |--|--|--|--|--|--|--|--|
 | **Shell** | ❕ | shell |  |  |  | [➔](http://localhost:3030/pages/app)/[➔](http://localhost:3030)/[➔](http://localhost:3030/pages/alert-placement) | |
 | **Shellbar ✔️** | ⚠️ | shell |  | [➔](https://sap.sharepoint.com/:b:/t/FundamentalUI/EeJ6Oeh0BmFGvwh_fGVHxPABZPvyIuuuxrAuPuvRKY3voQ?e=xtin3g) | [Default](https://app.zeplin.io/project/5a8c458b6e231fc65bddbdfb/dashboard?seid=5ab90e14c988da947304b944) | [➔](http://localhost:3030/shellbar) | |
-| **Action Bar** | ⚠️❕ | shell |  |  |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html)|
+| **Action Bar** | ⚠️❕ | shell |  | https://github.com/SAP/fundamental/issues/879 |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html)https://github.com/SAP/fundamental/issues/879|
 | **Product Menu ✔️** | ❕ |  |  |  |  | [➔](http://localhost:3030/product-menu) |  |
 | **Product Switcher ✔️** | ❕ |  |  |  |  |  [➔](http://localhost:3030/product-switcher)|  |
 | **Shellbar Collapse ✔️** | ❕ |  |  |  |  |  [➔](http://localhost:3030/shellbar-collapse)|  |
