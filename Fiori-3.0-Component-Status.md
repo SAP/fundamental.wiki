@@ -54,7 +54,7 @@ Last updated
 |--|--|--|--|--|--|--|--|
 | **Shell** | ❕ | shell |  |  |  | [➔](http://localhost:3030/pages/app)/[➔](http://localhost:3030)/[➔](http://localhost:3030/pages/alert-placement) | |
 | **Shellbar ✔️** | ⚠️ | shell |  | [➔](https://sap.sharepoint.com/:b:/t/FundamentalUI/EeJ6Oeh0BmFGvwh_fGVHxPABZPvyIuuuxrAuPuvRKY3voQ?e=xtin3g) | [Default](https://app.zeplin.io/project/5a8c458b6e231fc65bddbdfb/dashboard?seid=5ab90e14c988da947304b944) | [➔](http://localhost:3030/shellbar) | |
-| **Action Bar** | ⚠️❕ | shell |  | https://github.com/SAP/fundamental/issues/879 |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html) [#879](https://github.com/SAP/fundamental/issues/879) |
+| **Action Bar** | ⚠️❕ | shell |  | [#879](https://github.com/SAP/fundamental/issues/879) |  | [➔](http://localhost:3030/action-bar) | [➔](https://sap.github.io/fundamental/components/action-bar.html) [#879](https://github.com/SAP/fundamental/issues/879) |
 | **Product Menu ✔️** | ❕ |  |  |  |  | [➔](http://localhost:3030/product-menu) |  |
 | **Product Switcher ✔️** | ❕ |  |  |  |  |  [➔](http://localhost:3030/product-switcher)|  |
 | **Shellbar Collapse ✔️** | ❕ |  |  |  |  |  [➔](http://localhost:3030/shellbar-collapse)|  |
@@ -64,7 +64,7 @@ Last updated
 | **Navigation** | ❕ | shell |  |  |  | [➔](http://localhost:3030/side-nav) | [➔](https://sap.github.io/fundamental/components/side-navigation.html) |
 | **Global Navigation** | ❌ | shell |  |  |  | [➔](http://localhost:3030/global-nav) | [➔](https://sap.github.io/fundamental/layouts/global-navigation.html) |
 | **Mega Menu** | ❌ | shell |  |  |  | [➔](http://localhost:3030/mega-menu) | [➔](https://sap.github.io/fundamental/components/mega-menu.html) |
-| **Footer Toolbar** |❕ |  | [#908](https://github.com/SAP/fundamental/issues/908) |  |  | | [#908](https://github.com/SAP/fundamental/issues/908) |
+| **Footer Toolbar** |❕ |  | [#908](https://github.com/SAP/fundamental/issues/908) |  |  |  | [#908](https://github.com/SAP/fundamental/issues/908) |
 
 ## components
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
