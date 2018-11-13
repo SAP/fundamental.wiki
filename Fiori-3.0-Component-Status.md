@@ -24,7 +24,7 @@ Last updated
 
 |  | Status | Package | Version | Specs | Design | Dev | Docs |
 |--|--|--|--|--|--|--|--|
-| **Colors ✔️** | ⚠️ | core | 1.3 |  | [Default](https://zpl.io/2ZzGpJE) | [➔](http://localhost:3030/pages/styles) [#881](https://github.com/SAP/fundamental/issues/881) | [➔](http://localhost:4000/foundation/colors.html) |
+| **Colors ✔️** | ⚠️ | core | 1.3 |  | [Design Sheet](https://zpl.io/2yl9EeJ) ✅| [➔](http://localhost:3030/pages/styles) [#881](https://github.com/SAP/fundamental/issues/881) | [➔](http://localhost:4000/foundation/colors.html) |
 | **Grid** | ⚠️ | layout | 1.3 |  |  | [➔](http://localhost:3030/pages/grid) [#906](https://github.com/SAP/fundamental/issues/906) | [➔](http://localhost:4000/foundation/grid.html) [#801](https://github.com/SAP/fundamental/issues/801) |
 | **Spacing ✔️** | ❕ | core | 1.3 |  | [Default](https://app.zeplin.io/project/5b169f030f5e5e5d1255fe46/screen/5bbe4c87796c0d0aec0125aa) | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/spacing.html) |
 | **Type ✔️** | ❕ | core | 1.3 |  | [Default](https://app.zeplin.io/project/5b169f030f5e5e5d1255fe46/screen/5bbe4c3e7265930a07838937) | [➔](http://localhost:3030/pages/styles) | [➔](https://sap.github.io/fundamental/foundation/type.html) |
