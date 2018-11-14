@@ -10,7 +10,7 @@
 - [ ] Data Model is Accurate
 - [ ] Acessibility Standards are met 
 - [ ] Works with Dark Theme 
-- [ ] Works in Compact mode 
+- [ ] Works in Compact mode (not yet avialable) 
 - [ ] Localiation/Internationalization Support
 
 
