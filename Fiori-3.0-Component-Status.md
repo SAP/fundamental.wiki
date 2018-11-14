@@ -6,7 +6,7 @@
 - ❕  Lacks Fiori 3.0 guidelines
 - ⬇️  Consider deprecating
 - ❌  Deprecated
-- ✔️  MVS Phase 1 (End of year) 
+- ✔️  [MVS Phase 1 (End of year)](https://github.com/SAP/fundamental/issues/981)
 
 <!--
 [➔]()
