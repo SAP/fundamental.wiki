@@ -9,14 +9,14 @@
 ### Code Complete DOD 
 - [ ] Data Model is Accurate
 - [ ] Acessibility Standards are met 
-- [ ] Works with Dark Theme 
-- [ ] Works in Compact mode (not yet avialable) 
+- [ ] Works with Dark Theme (not yet avialable)
+- [ ] Works in Compact mode 
 - [ ] Localiation/Internationalization Support
 
 
 ### Testing DoD
 - [ ] SCSS linted (nothing in place yet) 
-- [ ] Markup??? (nothing in place yet 
+- [ ] Markup??? (nothing in place yet)
 - [ ] Visual regression tests passed (BackStop JS POC) 
 
 
