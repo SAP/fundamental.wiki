@@ -6,7 +6,7 @@ We are committed to following fast so our release plans are constantly being re-
 ## [Release 1.4.1](https://github.com/SAP/fundamental/milestone/22)
 
 > **2018 Q4**
-> THEME: Bug fixes, stabilization, test framework improvements
+> Bug fixes, stabilization, test framework improvements
 
 
 ## [Release 1.4.2](https://github.com/SAP/fundamental/milestone/20)
