@@ -3,13 +3,13 @@ The entire SAP design community is involved in defining and refining the new Fio
 
 We are committed to following fast so our release plans are constantly being re-prioritized based on the latest design decisions. We appreciate all input and feedback as we  strive to continually improve and enhance the library to meet the needs of our SAP, partner and customer dev teams.
 
-## [Release 1.4.1](https://github.com/SAP/fundamental/milestone/14)
+## [Release 1.4.1](https://github.com/SAP/fundamental/milestone/22)
 
 > **2018 Q4**
 > THEME: Bug fixes, stabilization, test framework improvements
 
 
-## [Release 1.4.2](https://github.com/SAP/fundamental/milestone/14)
+## [Release 1.4.2](https://github.com/SAP/fundamental/milestone/20)
 
 > **2019 Q1**
 > THEME: 
