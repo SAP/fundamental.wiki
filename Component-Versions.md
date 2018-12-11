@@ -17,7 +17,7 @@ Each component is labeled with a status and version number indicating the last t
 
 ## Foundation
 |  | Status | Key | Introduced | Updated |
-|--|--|--|--|
+|--|--|--|--|--|
 | **Colors ** | 💙 | `colors` | 1.0.0 | 1.3.0 |
 | **Spacing ** | 💙 | `spacing`, <br>`spacing-common` | 1.0.0 | 1.3.0 |
 | **Type ** | 💙 | `type` | 1.0.0 | 1.3.0 |
@@ -26,12 +26,12 @@ Each component is labeled with a status and version number indicating the last t
 
 ## Icons
 |  | Status | Key | Introduced | Updated |
-|--|--|--|--|
+|--|--|--|--|--|
 | **Icons** | 💚 | `sap-icon` | 1.0.0 | &nbsp; |
 
 ## Floorplan Elements
 |  | Status | Package | Introduced | Updated |
-|--|--|--|--|
+|--|--|--|--|--|
 | **Action Bar** | 🧡  | `action-bar` | 1.1.0 | &nbsp; |
 | **Shellbar ** | 💙  | `shellbar` | 1.4.0 | &nbsp; |
 | **Product Menu ** | 💛  |  `product-menu` | 1.4.0 | &nbsp; |
@@ -42,7 +42,7 @@ Each component is labeled with a status and version number indicating the last t
 
 ## Components
 |  | Status | Package | Introduced | Updated |
-|--|--|--|--|
+|--|--|--|--|--|
 | **Badge** | 💚 | `badge` | 1.0.0 | &nbsp; |
 | **Label** | 💚 | `label` | 1.0.0 | &nbsp; |
 | **Counter** | 💚 | `counter` | 1.4.0 | &nbsp; |
@@ -75,7 +75,7 @@ Each component is labeled with a status and version number indicating the last t
 
 ## Form Elements
 |  | Status | Package | Introduced | Updated |
-|--|--|--|--|
+|--|--|--|--|--|
 | **Checkbox ** | 💙 | `checkbox` | 1.0.0 | 1.3.2 |
 | **Input ** | 💙 | `input` | 1.0.0  | 1.3.0 |
 | **Radio ** | 💚 | `radio` | 1.0.0 | &nbsp; |
@@ -93,7 +93,7 @@ Each component is labeled with a status and version number indicating the last t
 
 ## Layout
 |  | Status | Key | Introduced | Updated |
-|--|--|--|--|
+|--|--|--|--|--|
 | **Shell** | 💙 | layout | 1.4.0 | &nbsp; |
 | **App** | 🧡 |  layout| 1.4.0 | &nbsp; |
 | **Page** | 🧡 | layout |  | &nbsp; |
@@ -106,7 +106,7 @@ Each component is labeled with a status and version number indicating the last t
 
 ## Utilities
 |  | Status | Key | Introduced | Updated |
-|--|--|--|--|
+|--|--|--|--|--|
 | **Animation** |  | helpers |  | &nbsp; |
 | **Backgrounds** |  | helpers |  | &nbsp; |
 | **Borders** |  | helpers |  | &nbsp; |
