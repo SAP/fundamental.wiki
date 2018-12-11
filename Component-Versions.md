@@ -4,13 +4,13 @@ Fiori Fundamentals is in active development to match the Fiori 3 design system w
 
 ## Status key
 
-|Label|Description|
-|--|--|
-| 💚  &nbsp; **Stable** | Safe to use, no major updates planned. |
-| 💙  &nbsp; **New release** | Newly updated styles, there may be room for improvement and some bugs |
-| 💛  &nbsp; **Experimental** | WIP that may be used but be prepared for changes in the future  |
-| 🧡  &nbsp; **In Review** | These are being actively reviewed to be refactored, safe to use but talk to us |
-| 💔  &nbsp; **Deprecated** | These should not be used and will be removed in the future |
+| |Label|Description|
+|--|--|--|
+| 💚 | &nbsp; **Stable** | Safe to use, no major updates planned. |
+| 💙 | &nbsp; **New release** | Newly updated styles, there may be room for improvement and some bugs |
+| 💛 | &nbsp; **Experimental** | WIP that may be used but be prepared for changes in the future  |
+| 🧡 | &nbsp; **In Review** | These are being actively reviewed to be refactored, safe to use but talk to us |
+| 💔 | &nbsp; **Deprecated** | These should not be used and will be removed in the future |
 
 ## Library elements
 Each component is labeled with a status and version number indicating the last time it was updated.
