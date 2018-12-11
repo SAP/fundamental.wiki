@@ -1,4 +1,4 @@
-# Component development status
+# Development status
 
 Fiori Fundamentals is in active development to match the Fiori 3 design system which continues to evolve. We strive to avoid markup changes and focus on styles but that is not alway possible. The status of each component is shown to help you feel confident in when using the library.
 
