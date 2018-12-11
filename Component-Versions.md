@@ -39,6 +39,7 @@ Each component is labeled with a status and version number indicating the last t
 | **User Menu** | 💛 | `user-menu` | 1.4.0 | &nbsp; |
 | **Global Navigation** | 💔 | `global-nav` | 1.0.0 | &nbsp; |
 | **Mega Menu** | 💔 | `mega-menu` | 1.0.0 | &nbsp; |
+| **Sidenav** | 🧡 | `side-nav` | 1.0.0 | &nbsp; |
 
 ## Components
 |  | Status | Package | Introduced | Updated |
@@ -51,7 +52,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Identifier** | 💙 | `identifier` | 1.0.0 | 1.3.2 |
 | **Image** | 💙 |  `image` | 1.0.0 | &nbsp; |
 | **Button** | 💚 | `button` | 1.0.0 | 1.3.0 |
-| **Button Group** | 💙 | `button-group`<br>,`segmented-button` | 1.0.0 | 1.3.0 |
+| **Button Group** | 💙 | `button-group`,<br>`segmented-button` | 1.0.0 | 1.3.0 |
 | **Breadcrumb** | 🧡 | `breadcrumb` |  1.0.0 | &nbsp; |
 | **Calendar** | 💛 | `calendar` | 1.1.0 | &nbsp; |
 | **Contextual Menu** | 🧡 | `contextual-menu` | 1.0.0 | &nbsp; |
@@ -62,6 +63,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Spinner** | 🧡  | `spinner` | 1.0.0 | &nbsp; |
 | **Menu** | 🧡 | `menu` | 1.1.0 |  &nbsp; |
 | **Modal** | 🧡 | `modal` | 1.0.0 | &nbsp; |
+| **Nav** | 💛 | `nav` | 1.0.0 |  &nbsp; |
 | **Pagination** | 💚 | `pagination` | 1.0.0 |   &nbsp; |
 | **Popover** | 🧡 | `popover` | 1.1.0 | 1.2.1 |
 | **Table** | 🧡 | `table` | 1.0.0 | 1.2.0 |
@@ -83,37 +85,40 @@ Each component is labeled with a status and version number indicating the last t
 | **Textarea** | 💙 | `textarea` | 1.0.0 | 1.3.0 |
 | **Form Group** | 💚 | `form`,<br>`form__group` | 1.0.0 |   &nbsp; |
 | **Input Group** | 💚 | `input-group` | 1.0.0 |   &nbsp; |
-| **Combobox Input** |  | forms | | &nbsp; |
-| **Date Picker** |  | forms |  | &nbsp; |
-| **Localization Editor** |  | forms |  |   &nbsp; |
-| **Multi Input** |  | forms |  | &nbsp; |
-| **Search Input** |  | forms |  | &nbsp; |
-| **Time Picker** |  | forms |  | &nbsp; |
+| **Combobox Input** | 💛 | `combobox-input` | 1.2.0 | 1.2.1 |
+| **Date Picker** | 💛 | `date-picker` | 1.1.0 | &nbsp; |
+| **Localization Editor** | 💛 | `localization-editor` | 1.2.0 |   &nbsp; |
+| **Multi Input** | 💛 | `multi-input` | 1.2.0 | 1.2.1 |
+| **Search Input** | 💛 | `search-input` | 1.2.0 | 1.4.0 |
+| **Time Picker** | 🧡 | `time-picker` | 1.1.0 | 1.3.0 |
 | **Toggle** | 💚 | `toggle` | 1.0.0 | &nbsp; |
 
 ## Layout
 |  | Status | Key | Introduced | Updated |
 |--|--|--|--|--|
-| **Shell** | 💙 | layout | 1.4.0 | &nbsp; |
-| **App** | 🧡 |  layout| 1.4.0 | &nbsp; |
-| **Page** | 🧡 | layout |  | &nbsp; |
-| **Sections** |  | layout |  |&nbsp; |
-| **Grid/Columns** |  | layout |  | &nbsp; |
-| **Panels** |  | layout |  | &nbsp; |
-| **Panel Grid** |  | layout |  | &nbsp; |
-| **Tile Grid** |  | layout |  | &nbsp; |
-| **Cards** |  | layout |  | &nbsp; |
+| **Shell** | 💙 | `shell` | 1.4.0 | &nbsp; |
+| **UI** | 💔 | `ui` | 1.0.0 | &nbsp; |
+| **App** | 💙 |  `app` | 1.0.0 | 1.4.0 |
+| **Page** | 💚 | `page` | 1.0.0 | &nbsp; |
+| **Overlay** | 💚 | `overlay` | 1.0.0 | 1.1.0 |
+| **Sections** | 💚 | `section` | 1.0.0 | &nbsp; |
+| **Container** | 🧡 | `container` | 1.0.0 | &nbsp; |
+| **Column** | 🧡 | `col` | 1.0.0 | &nbsp; |
+| **Panels** | 💚 | `panel` | 1.0.0 | 1.1.0 |
+| **Panel Grid** | 💚 | `panel-grid` | 1.0.0 | &nbsp; |
+| **Tile Grid** | 💚 | `tile-grid` | 1.0.0 | &nbsp; |
 
-## Utilities
+## Helpers
 |  | Status | Key | Introduced | Updated |
 |--|--|--|--|--|
-| **Animation** |  | helpers |  | &nbsp; |
-| **Backgrounds** |  | helpers |  | &nbsp; |
-| **Borders** |  | helpers |  | &nbsp; |
-| **Boxes** |  | helpers |  | &nbsp; |
-| **Colors** |  | helpers |  | &nbsp; |
-| **Flexbox** |  | helpers |  | &nbsp; |
-| **Grid** |  | helpers |  |   &nbsp; |
-| **Layout** |  | helpers |  | &nbsp; |
-| **Spacing** |  | helpers |  | &nbsp; |
-| **Typography** |  | helpers |  | &nbsp; |
+| **Layout** | 💚 | `has-clearfix`,<br>`has-float` | 1.0.0 | &nbsp; |
+| **Backgrounds** | 💚 | `has-background-*` | 1.0.0 | &nbsp; |
+| **Borders** | 💙 | `has-border-*` | 1.3.3 | &nbsp; |
+| **Box Shadow** | 💚 | `has-box-shadow` | 1.0.0 | &nbsp; |
+| **Colors** | 💚 | `has-color` | 1.0.0 | &nbsp; |
+| **Display** | 💛 | `has-display` | 1.0.0 | 1.3.0 |
+| **Flex** | 💙 | `has-align-items` | 1.3.3 | &nbsp; |
+| **Grid** | 💚 | `has-grid` | 1.0.0 |  &nbsp; |
+| **Spacing** | 💙 | `has-height`,<br>`has-padding`,<br>`has-margin` | 1.0.0 | 1.3.0 |
+| **Table** | 💙 | `has-*-child` | 1.3.3 | &nbsp; |
+| **Typography** | 💚 | `has-type`,<br>`has-text-*`,<br>`has-font-*` | 1.0.0 | &nbsp; |
