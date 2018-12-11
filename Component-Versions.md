@@ -18,10 +18,10 @@ Each component is labeled with a status and version number indicating the last t
 ## Foundation
 |  | Status | Key | Introduced | Updated |
 |--|--|--|--|--|
-| **Colors ** | 💙 | `colors` | 1.0.0 | 1.3.0 |
-| **Spacing ** | 💙 | `spacing`, <br>`spacing-common` | 1.0.0 | 1.3.0 |
-| **Type ** | 💙 | `type` | 1.0.0 | 1.3.0 |
-| **Breakpoints ** | 💙 | `breakpoints` | 1.0.0 | 1.4.0 |
+| **Colors** | 💙 | `colors` | 1.0.0 | 1.3.0 |
+| **Spacing** | 💙 | `spacing`, <br>`spacing-common` | 1.0.0 | 1.3.0 |
+| **Type** | 💙 | `type` | 1.0.0 | 1.3.0 |
+| **Breakpoints** | 💙 | `breakpoints` | 1.0.0 | 1.4.0 |
 | **Grid** | 🧡 |  | 1.0.0 | &nbsp;  |
 
 ## Icons
@@ -33,10 +33,10 @@ Each component is labeled with a status and version number indicating the last t
 |  | Status | Package | Introduced | Updated |
 |--|--|--|--|--|
 | **Action Bar** | 🧡  | `action-bar` | 1.1.0 | &nbsp; |
-| **Shellbar ** | 💙  | `shellbar` | 1.4.0 | &nbsp; |
-| **Product Menu ** | 💛  |  `product-menu` | 1.4.0 | &nbsp; |
-| **Product Switcher ** | 💛  | `product-switcher` | 1.4.0 | &nbsp; |
-| **User Menu ** | 💛 | `user-menu` | 1.4.0 | &nbsp; |
+| **Shellbar** | 💙  | `shellbar` | 1.4.0 | &nbsp; |
+| **Product Menu** | 💛  |  `product-menu` | 1.4.0 | &nbsp; |
+| **Product Switcher** | 💛  | `product-switcher` | 1.4.0 | &nbsp; |
+| **User Menu** | 💛 | `user-menu` | 1.4.0 | &nbsp; |
 | **Global Navigation** | 💔 | `global-nav` | 1.0.0 | &nbsp; |
 | **Mega Menu** | 💔 | `mega-menu` | 1.0.0 | &nbsp; |
 
@@ -50,7 +50,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Alert** | 💙 | `alert` | 1.0.0 | 1.4.0 |
 | **Identifier** | 💙 | `identifier` | 1.0.0 | 1.3.2 |
 | **Image** | 💙 |  `image` | 1.0.0 | &nbsp; |
-| **Button ** | 💚 | `button` | 1.0.0 | 1.3.0 |
+| **Button** | 💚 | `button` | 1.0.0 | 1.3.0 |
 | **Button Group** | 💙 | `button-group`<br>,`segmented-button` | 1.0.0 | 1.3.0 |
 | **Breadcrumb** | 🧡 | `breadcrumb` |  1.0.0 | &nbsp; |
 | **Calendar** | 💛 | `calendar` | 1.1.0 | &nbsp; |
@@ -58,10 +58,10 @@ Each component is labeled with a status and version number indicating the last t
 | **Dropdown** | 💔 | `dropdown` | 1.0.0 | 1.2.0 |
 | **Inline Help** | 💚 | `inline-help` | 1.0.0 | 1.3.0 |
 | **List Group** | 🧡 | `list-group` | 1.0.0 | &nbsp; |
-| **Link ** | 💚 | `link` | 1.0.0 | &nbsp; |
-| **Spinner ** | 🧡  | `spinner` | 1.0.0 | &nbsp; |
+| **Link** | 💚 | `link` | 1.0.0 | &nbsp; |
+| **Spinner** | 🧡  | `spinner` | 1.0.0 | &nbsp; |
 | **Menu** | 🧡 | `menu` | 1.1.0 |  &nbsp; |
-| **Modal ** | 🧡 | `modal` | 1.0.0 | &nbsp; |
+| **Modal** | 🧡 | `modal` | 1.0.0 | &nbsp; |
 | **Pagination** | 💚 | `pagination` | 1.0.0 |   &nbsp; |
 | **Popover** | 🧡 | `popover` | 1.1.0 | 1.2.1 |
 | **Table** | 🧡 | `table` | 1.0.0 | 1.2.0 |
@@ -76,19 +76,19 @@ Each component is labeled with a status and version number indicating the last t
 ## Form Elements
 |  | Status | Package | Introduced | Updated |
 |--|--|--|--|--|
-| **Checkbox ** | 💙 | `checkbox` | 1.0.0 | 1.3.2 |
-| **Input ** | 💙 | `input` | 1.0.0  | 1.3.0 |
-| **Radio ** | 💚 | `radio` | 1.0.0 | &nbsp; |
-| **Select ** | 💙 | `select` | 1.0.0 | 1.3.0 |
-| **Textarea ** | 💙 | `textarea` | 1.0.0 | 1.3.0 |
+| **Checkbox** | 💙 | `checkbox` | 1.0.0 | 1.3.2 |
+| **Input** | 💙 | `input` | 1.0.0  | 1.3.0 |
+| **Radio** | 💚 | `radio` | 1.0.0 | &nbsp; |
+| **Select** | 💙 | `select` | 1.0.0 | 1.3.0 |
+| **Textarea** | 💙 | `textarea` | 1.0.0 | 1.3.0 |
 | **Form Group** | 💚 | `form`,<br>`form__group` | 1.0.0 |   &nbsp; |
 | **Input Group** | 💚 | `input-group` | 1.0.0 |   &nbsp; |
-| **Combobox Input ** |  | forms | | &nbsp; |
-| **Date Picker ** |  | forms |  | &nbsp; |
+| **Combobox Input** |  | forms | | &nbsp; |
+| **Date Picker** |  | forms |  | &nbsp; |
 | **Localization Editor** |  | forms |  |   &nbsp; |
-| **Multi Input ** |  | forms |  | &nbsp; |
-| **Search Input ** |  | forms |  | &nbsp; |
-| **Time Picker ** |  | forms |  | &nbsp; |
+| **Multi Input** |  | forms |  | &nbsp; |
+| **Search Input** |  | forms |  | &nbsp; |
+| **Time Picker** |  | forms |  | &nbsp; |
 | **Toggle** | 💚 | `toggle` | 1.0.0 | &nbsp; |
 
 ## Layout
