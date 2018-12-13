@@ -33,7 +33,7 @@ Each component is labeled with a status and version number indicating the last t
 |  | Status | Package | Introduced | Updated |
 |--|--|--|--|--|
 | **Action Bar** | 🧡  | `action-bar` | 1.1.0 | &nbsp; |
-| **Shellbar** | 💙  | `shellbar` | 1.4.0 | &nbsp; |
+| **Shellbar** | 💛  | `shellbar` | 1.4.0 | &nbsp; |
 | **Product Menu** | 💛  |  `product-menu` | 1.4.0 | &nbsp; |
 | **Product Switcher** | 💛  | `product-switcher` | 1.4.0 | &nbsp; |
 | **User Menu** | 💛 | `user-menu` | 1.4.0 | &nbsp; |
