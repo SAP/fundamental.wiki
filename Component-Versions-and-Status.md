@@ -55,7 +55,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Button Group** | 💙 | `button-group`,<br>`segmented-button` | 1.0.0 | 1.3.0 |
 | **Breadcrumb** | 🧡 | `breadcrumb` |  1.0.0 | &nbsp; |
 | **Calendar** | 💛 | `calendar` | 1.1.0 | &nbsp; |
-| **Contextual Menu** | 🧡 | `contextual-menu` | 1.0.0 | &nbsp; |
+| **Contextual Menu** | 🧡 | `contextual-menu` | 1.0.0 | 1.4.1 |
 | **Dropdown** | 💔 | `dropdown` | 1.0.0 | 1.2.0 |
 | **Inline Help** | 💚 | `inline-help` | 1.0.0 | 1.3.0 |
 | **List Group** | 🧡 | `list-group` | 1.0.0 | &nbsp; |
