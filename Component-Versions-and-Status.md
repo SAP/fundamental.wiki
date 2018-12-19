@@ -52,7 +52,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Identifier** | 💙 | `identifier` | 1.0.0 | 1.3.2 |
 | **Image** | 🧡 |  `image` | 1.0.0 | &nbsp; |
 | **Button** | 💚 | `button` | 1.0.0 | 1.3.0 |
-| **Button Group** | 💙 | `button-group`,<br>`segmented-button` | 1.0.0 | 1.3.0 |
+| **Button Group** | 💚 | `button-group`,<br>`segmented-button` | 1.0.0 | 1.3.0 |
 | **Breadcrumb** | 🧡 | `breadcrumb` |  1.0.0 | &nbsp; |
 | **Calendar** | 💛 | `calendar` | 1.1.0 | &nbsp; |
 | **Contextual Menu** | 🧡 | `contextual-menu` | 1.0.0 | 1.4.1 |
@@ -63,7 +63,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Spinner** | 🧡  | `spinner` | 1.0.0 | &nbsp; |
 | **Menu** | 🧡 | `menu` | 1.1.0 |  &nbsp; |
 | **Modal** | 🧡 | `modal` | 1.0.0 | &nbsp; |
-| **Nav** | 💛 | `nav` | 1.0.0 |  &nbsp; |
+| **Nav** | 🧡 | `nav` | 1.0.0 |  &nbsp; |
 | **Pagination** | 💚 | `pagination` | 1.0.0 |   &nbsp; |
 | **Popover** | 🧡 | `popover` | 1.1.0 | 1.2.1 |
 | **Table** | 🧡 | `table` | 1.0.0 | 1.2.0 |
@@ -71,18 +71,18 @@ Each component is labeled with a status and version number indicating the last t
 | **Tile** | 🧡 | `tile` | 1.0.0 | &nbsp; |
 | **Product Tile** | 🧡 | `product-tile` | 1.0.0 | &nbsp; |
 | **Time** | 🧡 | `time` | 1.1.0 | &nbsp; |
-| **Tree** | 💚 | `tree` | 1.0.0 |   &nbsp; |
+| **Tree** | 🧡 | `tree` | 1.0.0 |   &nbsp; |
 | **Tag** | 💔 | `tag`  | 1.0.0 | &nbsp; |
 | **Token** | 💚 | `token` | 1.3.0 | &nbsp; |
 
 ## Form Elements
 |  | Status | Package | Introduced | Updated |
 |--|--|--|--|--|
-| **Checkbox** | 💙 | `checkbox` | 1.0.0 | 1.3.2 |
-| **Input** | 💙 | `input` | 1.0.0  | 1.3.0 |
+| **Checkbox** | 💚 | `checkbox` | 1.0.0 | 1.3.2 |
+| **Input** | 💚 | `input` | 1.0.0  | 1.3.0 |
 | **Radio** | 💚 | `radio` | 1.0.0 | &nbsp; |
-| **Select** | 💙 | `select` | 1.0.0 | 1.3.0 |
-| **Textarea** | 💙 | `textarea` | 1.0.0 | 1.3.0 |
+| **Select** | 💚 | `select` | 1.0.0 | 1.3.0 |
+| **Textarea** | 💙 | `textarea` | 1.0.0 | 1.4.1 |
 | **Form Group** | 💚 | `form`,<br>`form__group` | 1.0.0 |   &nbsp; |
 | **Input Group** | 💚 | `input-group` | 1.0.0 |   &nbsp; |
 | **Combobox Input** | 💛 | `combobox-input` | 1.2.0 | 1.2.1 |
@@ -90,7 +90,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Localization Editor** | 💛 | `localization-editor` | 1.2.0 |   &nbsp; |
 | **Multi Input** | 💛 | `multi-input` | 1.2.0 | 1.2.1 |
 | **Search Input** | 💛 | `search-input` | 1.2.0 | 1.4.0 |
-| **Time Picker** | 🧡 | `time-picker` | 1.1.0 | 1.3.0 |
+| **Time Picker** | 💛 | `time-picker` | 1.1.0 | 1.3.0 |
 | **Toggle** | 💚 | `toggle` | 1.0.0 | &nbsp; |
 
 ## Layout
