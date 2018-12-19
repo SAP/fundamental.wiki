@@ -50,7 +50,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Status Label** | 💚 | `status-label` | 1.1.0 | &nbsp; |
 | **Alert** | 💙 | `alert` | 1.0.0 | 1.4.0 |
 | **Identifier** | 💙 | `identifier` | 1.0.0 | 1.3.2 |
-| **Image** | 💙 |  `image` | 1.0.0 | &nbsp; |
+| **Image** | 🧡 |  `image` | 1.0.0 | &nbsp; |
 | **Button** | 💚 | `button` | 1.0.0 | 1.3.0 |
 | **Button Group** | 💙 | `button-group`,<br>`segmented-button` | 1.0.0 | 1.3.0 |
 | **Breadcrumb** | 🧡 | `breadcrumb` |  1.0.0 | &nbsp; |
