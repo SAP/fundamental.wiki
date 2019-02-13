@@ -7,8 +7,8 @@ Fiori Fundamentals is in active development to match the Fiori 3 design system w
 | |Label|Description|
 |--|--|--|
 | 💚 | **Stable** | Safe to use, no major updates planned. |
-| 💙 | **New release** | Newly updated styles, there may be room for improvement and some bugs |
-| 💛 | **Experimental** | WIP that may be used but be prepared for changes in the future  |
+| 💚 | **New release** | Newly updated styles, there may be room for improvement and some bugs |
+| 🧡 | **Experimental** | WIP that may be used but be prepared for changes in the future  |
 | 🧡 | **In Review** | These are being actively reviewed to be refactored, safe to use but talk to us |
 | 💔 | **Deprecated** | These should not be used and will be removed in the future |
 
