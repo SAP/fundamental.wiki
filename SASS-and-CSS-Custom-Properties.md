@@ -64,15 +64,14 @@ body {
 }
 ```
 
-This approach is easy to implement since it does not rely on unique property names. Authors could easily override by setting the themeable property for any custom element.
+This approach is easy to understand and implement since it does not rely on unique property names. Authors could easily override by setting the themeable property for any custom element.
 
 ```
 .fd-custom-button {
 	--fd-color-text: var(--fd-color-accent-2);
 }
 ```
-
-However, it does not solve the `:host` issue where the specificity of the class name would still override the element block.
+It could be argued this is the primary intended benefit of custom properties which take great advantage of the inheritance cascade. However, it does not solve the `:host` issue where the specificity of the class name would still override the element block.
 
 ```
 :host {
@@ -80,9 +79,11 @@ However, it does not solve the `:host` issue where the specificity of the class 
 }
 ```
 
+The "cascade" part of CSS has been shunned in recent years as devs desire bulletproof styles attached to components yet developers still need configurable styles at the highest and lowest levels. Another approach is needed.
+
 ### Global theme parameters
 
-Themeable parameters that are exposed globally can be overridden easily in elements and components. A larger set of custom properties could be added to the `:root` which can be used across all components.
+Themeable parameters that are exposed globally can be overridden easily in elements and components. A larger set of custom properties could be added to the `:root` which can be used across all components. This is an accepted practice already when setting up SASS/LESS architectures.
 
 A separation is recommended by base parameters and semantic parameters where the former are used by the latter.
 
