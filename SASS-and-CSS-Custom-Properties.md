@@ -34,7 +34,7 @@ However, specificity becomes a problem when setting component-level variables.
 ```
 
 The above will do nothing. The existing custom property set in the button block — `.fd-button,
-[class*=fd-button--]` has a greater specificity.
+[class*=fd-button--]` — has a greater specificity.
 
 There are two approaches worth considering.
 
