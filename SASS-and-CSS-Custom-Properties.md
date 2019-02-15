@@ -91,11 +91,11 @@ A separation is recommended by base parameters and semantic parameters where the
 :root {
 	//core parameters
 	--fd-color-action-1: #0a6ed1;
-  --fd-color-action-2: white;
+        --fd-color-action-2: white;
 	--fd-color-shell-1: #354a5f;
-  --fd-color-shell-2: #d1e8ff;
+        --fd-color-shell-2: #d1e8ff;
 	--fd-color-background-1: #edeef0;
-  --fd-color-background-2: white;
+        --fd-color-background-2: white;
 	//semantic parameters
 	--fd-brand-color: var(--fd-color-action-1);
 	--fd-shell-color: var(--fd-color-shell-1);
