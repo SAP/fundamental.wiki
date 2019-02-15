@@ -119,8 +119,8 @@ The semantic parameters should be used in the individual components.
 ```
 
 There are a few concerns with this approach.
-1. CSS variables do not act the same as SASS/LESS variables but they are being used the same way, not taking advantage of inheritance capabilities.
-2. Exposing variables at a global level increases the risk of misuse where a dev may pick a variable based on the color value and not the semantic value, e.g., a `--fd-button-color` is used for a border.
+1. CSS variables do not act the same as SASS/LESS variables but they are being used the same way, not taking advantage of inheritance capabilities (good or bad opinions aside).
+2. Exposing variables at a global level increases the risk of misuse where a dev may pick a variable based on the color value and not the semantic value, e.g., a `--fd-button-background-color` is used for a border.
 3. More global parameters to manage and document.
 
 ## Recommended
@@ -179,22 +179,18 @@ Adopting the vars as-is will require component-by-component updates.
 
 ## Natural outcomes
 
-If theme parameters are supplied, including derived values, the need for SASS for configuration is becomes less important.
+If theme parameters are supplied, including derived values, the need for SASS for configuration is becomes less important. Many teams are abandoning SASS and LESS in favor of plain CSS as styles have become more modular.
 
 Theme planning should be focused around evaluating the need for SASS for all variable setting. There are open questions around how implementers will use the library to build custom themes. A central tool will eventually allow for a customer to create a custom theme and export the file or have it available via an API.
 
-In the short-term, it may still be a valid use case for a developer or partner to modify the SASS to build a custom theme.
-
-This should be researched and considered.
+In the short-term, it may still be a valid use case for a developer or partner to modify the SASS to build a custom theme. SAP products are built and maintained for many years by developers with a variety of experience and expertise. Decisions do not need to be made for a lowest common denominator but that should be researched and considered.
 
 ## Use cases
 
 - As a developer, I want to use the full Fundamentals library in my application to apply consistent Fiori 3 look and feel.
 - As a developer, I want to use the Fundamentals library to encapsulate Fiori 3 styles in custom Angular components.
 - As a developer, I want to use the Fundamentals library to encapsulate Fiori 3 styles in custom React components using CSS modules.
-
-
-
+- As a developer, I want to use the CSS of one component of the library to construct a custom component.
 
 
 # References
