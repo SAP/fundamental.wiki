@@ -18,10 +18,10 @@ Each component is labeled with a status and version number indicating the last t
 ## Foundation
 |  | Status | Key | Introduced | Updated |
 |--|--|--|--|--|
-| **Colors** | 💙 | `colors` | 1.0.0 | 1.3.0 |
-| **Spacing** | 💙 | `spacing`, <br>`spacing-common` | 1.0.0 | 1.3.0 |
-| **Type** | 💙 | `type` | 1.0.0 | 1.3.0 |
-| **Breakpoints** | 💙 | `breakpoints` | 1.0.0 | 1.4.0 |
+| **Colors** | 💚 | `colors` | 1.0.0 | 1.3.0 |
+| **Spacing** | 💚 | `spacing`, <br>`spacing-common` | 1.0.0 | 1.3.0 |
+| **Type** | 💚 | `type` | 1.0.0 | 1.3.0 |
+| **Breakpoints** | 💚 | `breakpoints` | 1.0.0 | 1.4.0 |
 | **Grid** | 🧡 |  | 1.0.0 | &nbsp;  |
 
 ## Icons
@@ -48,8 +48,8 @@ Each component is labeled with a status and version number indicating the last t
 | **Label** | 💚 | `label` | 1.0.0 | &nbsp; |
 | **Counter** | 💚 | `counter` | 1.4.0 | &nbsp; |
 | **Status Label** | 💚 | `status-label` | 1.1.0 | &nbsp; |
-| **Alert** | 💙 | `alert` | 1.0.0 | 1.4.0 |
-| **Identifier** | 💙 | `identifier` | 1.0.0 | 1.3.2 |
+| **Alert** | 💚 | `alert` | 1.0.0 | 1.4.0 |
+| **Identifier** | 💚 | `identifier` | 1.0.0 | 1.3.2 |
 | **Image** | 🧡 |  `image` | 1.0.0 | &nbsp; |
 | **Button** | 💚 | `button` | 1.0.0 | 1.3.0 |
 | **Button Group** | 💚 | `button-group`,<br>`segmented-button` | 1.0.0 | 1.3.0 |
@@ -82,7 +82,7 @@ Each component is labeled with a status and version number indicating the last t
 | **Input** | 💚 | `input` | 1.0.0  | 1.3.0 |
 | **Radio** | 💚 | `radio` | 1.0.0 | &nbsp; |
 | **Select** | 💚 | `select` | 1.0.0 | 1.3.0 |
-| **Textarea** | 💙 | `textarea` | 1.0.0 | 1.4.1 |
+| **Textarea** | 💚 | `textarea` | 1.0.0 | 1.4.1 |
 | **Form Group** | 💚 | `form`,<br>`form__group` | 1.0.0 |   &nbsp; |
 | **Input Group** | 💚 | `input-group` | 1.0.0 |   &nbsp; |
 | **Combobox Input** | 💛 | `combobox-input` | 1.2.0 | 1.2.1 |
@@ -96,9 +96,9 @@ Each component is labeled with a status and version number indicating the last t
 ## Layout
 |  | Status | Key | Introduced | Updated |
 |--|--|--|--|--|
-| **Shell** | 💙 | `shell` | 1.4.0 | &nbsp; |
+| **Shell** | 💚 | `shell` | 1.4.0 | &nbsp; |
 | **UI** | 💔 | `ui` | 1.0.0 | &nbsp; |
-| **App** | 💙 |  `app` | 1.0.0 | 1.4.0 |
+| **App** | 💚 |  `app` | 1.0.0 | 1.4.0 |
 | **Page** | 💚 | `page` | 1.0.0 | &nbsp; |
 | **Overlay** | 💚 | `overlay` | 1.0.0 | 1.1.0 |
 | **Sections** | 💚 | `section` | 1.0.0 | &nbsp; |
@@ -113,12 +113,12 @@ Each component is labeled with a status and version number indicating the last t
 |--|--|--|--|--|
 | **Layout** | 💚 | `has-clearfix`,<br>`has-float` | 1.0.0 | &nbsp; |
 | **Backgrounds** | 💚 | `has-background-*` | 1.0.0 | &nbsp; |
-| **Borders** | 💙 | `has-border-*` | 1.3.3 | &nbsp; |
+| **Borders** | 💚 | `has-border-*` | 1.3.3 | &nbsp; |
 | **Box Shadow** | 💚 | `has-box-shadow` | 1.0.0 | &nbsp; |
 | **Colors** | 💚 | `has-color` | 1.0.0 | &nbsp; |
 | **Display** | 💛 | `has-display` | 1.0.0 | 1.3.0 |
-| **Flex** | 💙 | `has-align-items` | 1.3.3 | &nbsp; |
+| **Flex** | 💚 | `has-align-items` | 1.3.3 | &nbsp; |
 | **Grid** | 💚 | `has-grid` | 1.0.0 |  &nbsp; |
-| **Spacing** | 💙 | `has-height`,<br>`has-padding`,<br>`has-margin` | 1.0.0 | 1.3.0 |
-| **Table** | 💙 | `has-*-child` | 1.3.3 | &nbsp; |
+| **Spacing** | 💚 | `has-height`,<br>`has-padding`,<br>`has-margin` | 1.0.0 | 1.3.0 |
+| **Table** | 💚 | `has-*-child` | 1.3.3 | &nbsp; |
 | **Typography** | 💚 | `has-type`,<br>`has-text-*`,<br>`has-font-*` | 1.0.0 | &nbsp; |
