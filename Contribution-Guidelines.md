@@ -25,33 +25,32 @@ A good branch name would be (where issue #325 is the ticket you're working on):
 git checkout -b feature/325-japanese-translation
 ```
 
-## 4. Implement your fix or feature
+## 3. Implement your fix or feature
 
 At this point, you're ready to make your changes! Feel free to ask for help;
 everyone is a beginner at first :smile_cat:
 
 
-## 5. Run the test framework
+## 4. Run the test framework
 Any markup or CSS changes should begin the test framework. The component test framework loads only `core.scss` and individual component `.scss` files. **The HTML created here will be used on the documentation site.**
 - Follow seps 2 - 5 under [Download and Installation](https://github.com/SAP/fundamental#download-and-installation) in the `README`
 - Run `npm run test`
 - Go to [localhost:3030](http://localhost:3030)
 
-## 6. Run the documentation
+## 5. Run the documentation
 If your update requires changes to the documentation. The docs CSS is compiled from the source SASS.
 
 - Run `npm start`
 - Go to [localhost:4000](http://localhost:4000)
 
 
-## 7. Make a Pull Request
+## 6. Make a Pull Request
 
 Go to GitHub and [make a Pull Request](https://github.com/SAP/fundamental/pulls) :D
 
-In the subject of the pull request, use "feat:" to denote an enhancement, "fix:" to denote a bug fix, "chore:" for small configuration updates or "docs:" for documentation updates and briefly describe the bug fix or enhancement you're contributing.
+In the subject of the pull request, use `feat:` to denote an enhancement, `fix:` to denote a bug fix, `chore:` for small configuration updates or `docs:` for documentation updates and briefly describe the bug fix or enhancement you're contributing.
 
-
-## 8. Keeping your Pull Request updated
+## 7. Keeping your Pull Request updated
 
 If a maintainer asks you to "rebase" your PR, they're saying that a lot of code
 has changed, and that you need to update your branch so it's easier to merge.
@@ -81,7 +80,7 @@ git rebase master
 git push --set-upstream origin feature/325-japanese-translation
 ```
 
-## 9. Merging a PR (maintainers only)
+## 8. Merging a PR (maintainers only)
 
 A PR can only be merged into master by a maintainer if:
 
