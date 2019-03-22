@@ -6,7 +6,7 @@ The workflow to implement a new component or modify an existing component.
 - Develop component template and SASS as a standalone component
 - Follow development guidelines around BEM structure and SASS
 - Test in multiple browsers with no CSS dependencies and with common libs like Bootstrap
-- Create PR to branch `develop`
+- Create PR to branch `master`
 - Assign for code review
 
 ## Code Reviewer
@@ -20,7 +20,7 @@ The workflow to implement a new component or modify an existing component.
 > If approved continue ⤵︎, else send back to Developer ⤴︎
 
 ## Developer or Scrum Master
-- Merge PR to `develop` and delete the feature branch
+- Merge PR to `master` and delete the feature branch
 - Close the issue
 
 # Component data structures
