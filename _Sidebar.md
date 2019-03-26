@@ -3,6 +3,7 @@
 
 ## Developer Resources
 * [Contribution Guidelines](https://github.com/SAP/fundamental/wiki/Contribution-Guidelines)
+* [Contributor Covenant Code of Conduct](https://github.com/SAP/fundamental/wiki/Contributor-Covenant-Code-of-Conduct)
 * [Reporting an Issue](https://github.com/SAP/fundamental/wiki/Reporting-an-Issue)
 * [Development Guidelines](https://github.com/SAP/fundamental/wiki/Development-Guidelines)
 * [Gulp Processes](https://github.com/SAP/fundamental/wiki/Gulp-Processes)
