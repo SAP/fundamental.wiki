@@ -58,7 +58,7 @@ This is the interactivity part of the component. Options like `disabled`, `reado
 > NOTE: These state classes are the primary contract between UI and back-end. Angular developers should not need to worry about modifier classes, they should learn to toggle `is-` classes and `[aria-]` attributes. Keeps things simple and clean.
 
 ## aria
-Very similar to state these indicate interactivity. In most cases, these mirror state classes, however, **ARIA is preferred for accessibility** advantages. Additionally, `role`s can be set for some components, e.g., `role="button"` when using a non-button element like a `div`.
+Very similar to state these indicate interactivity. In most cases, these mirror state classes, however, **ARIA is preferred for accessibility** advantages. 
 
 ARIA and states classes are both included for convenience. In the CSS, these are usually together such as `.tn-button.is-disabled, .tn-button[aria-disabled=true]` ensuring they do the same thing.
 
