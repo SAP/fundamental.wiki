@@ -8,7 +8,7 @@ You can:
 
 ## SCSS src
 First, install the NPM package.
-`npm install fiori-fundamental --save`
+`npm install fiori-fundamentals --save`
 
 > The setup below is for Angular CLI apps but the general approach is valid for any framework but the pathing may be slightly different.
 
