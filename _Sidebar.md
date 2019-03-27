@@ -14,3 +14,4 @@
 * [Reporting an Issue](https://github.com/SAP/fundamental/wiki/Reporting-an-Issue)
 * [Advanced Customization](https://github.com/SAP/fundamental/wiki/Advanced-Customization)
 * [SASS and CSS Custom Properties](https://github.com/SAP/fundamental/wiki/SASS-and-CSS-Custom-Properties)
+* [LESS compatible Fiori Fundamentals](https://github.com/SAP/fundamental/wiki/LESS-compatible-Fiori-Fundamentals)
