@@ -31,10 +31,10 @@ At this point, you're ready to make your changes! Feel free to ask for help;
 everyone is a beginner at first :smile_cat:
 
 
-## 4. Run the test framework
+## 4. Run the test framework/playground
 Any markup or CSS changes should begin the test framework. The component test framework loads only `core.scss` and individual component `.scss` files. **The HTML created here will be used on the documentation site.**
 - Follow seps 2 - 5 under [Download and Installation](https://github.com/SAP/fundamental#download-and-installation) in the `README`
-- Run `npm run test`
+- Run `npm run playground:start`
 - Go to [localhost:3030](http://localhost:3030)
 
 ## 5. Run the documentation
@@ -48,7 +48,7 @@ If your update requires changes to the documentation. The docs CSS is compiled f
 
 Go to GitHub and [make a Pull Request](https://github.com/SAP/fundamental/pulls) :D
 
-In the subject of the pull request, use `feat:` to denote an enhancement, `fix:` to denote a bug fix, `chore:` for small configuration updates or `docs:` for documentation updates and briefly describe the bug fix or enhancement you're contributing.
+In the subject of the pull request, use `feat:` to denote an enhancement, `fix:` to denote a bug fix, `chore:` for small configuration updates or `docs:` for documentation updates and briefly describe the bug fix or enhancement you are contributing.
 
 ## 7. Keeping your Pull Request updated
 
