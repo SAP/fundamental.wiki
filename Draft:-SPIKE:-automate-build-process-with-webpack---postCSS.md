@@ -20,7 +20,7 @@
 ## Rollup
 * Like webpack, this also seems over-engineered for the task needed.
 
-## Bootstrap (node-sass, postcss, postcss-cli, clean-css-cli)
+## Bootstrap Inspired: node-sass, postcss, postcss-cli, clean-css-cli
 * `sassTask` replacement: 
 ```
 "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 scss/all.scss dist2/fiori-fundamentals.css",
