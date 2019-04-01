@@ -12,7 +12,7 @@
       * replaces `calc(var(foo))` with `~"calc(var(foo))"`
    * `pkg-fonts`: copies `scss/fonts` into `dist/fonts`
    * `pkg-icons`: copies `scss/icons` into `dist/icons`
-   * `pkg-images`: minifies images using `gulp-imagemin` and copies to `dist/images`
+   * `pkg-images`: minifies svg images from `public/images` using `gulp-imagemin` and copies to `dist/images`. There are currently no svg files there, so we can just copy for now.
 
 ## Webpack
 * working demo to make `fiori-fundamentals.css` file, but this seems like a lot of overhead for what can be a more direct task
@@ -41,7 +41,7 @@
 ```
 * `lessTask`
   * script to replace `calc(var(foo))` with `~"calc(var(foo)"`, + node-sass + autoprefixer task + clean task
-* `pkg-clean`, `pkg-icons`, `pkg-fonts` can be replaced by simple delete/copy cli tasks
+* `pkg-clean`, `pkg-icons`, `pkg-fonts`, `pkg-images` can be replaced by simple delete/copy cli tasks
 * `bannerTask` can be replaced with a script to add the following to all css files in dist:
 ```
 /*!
