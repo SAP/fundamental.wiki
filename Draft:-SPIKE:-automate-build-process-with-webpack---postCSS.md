@@ -19,6 +19,15 @@
 
 ## Rollup
 
-## Bootstrap
+## Bootstrap (node-sass, postcss)
 * [node-sass](https://github.com/sass/node-sass)
 * postcss & postcss-cli
+* `sassTask` replacement: 
+```
+"css:compile": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 scss/all.scss dist2/fiori-fundamentals.css",
+```
+* `minifyTask` + autprefixing replacement: 
+```
+"css:autoprefix": "postcss --use autoprefixer -b 'last 2 versions' < dist2/fiori-fundamentals.css | postcss --use cssnano > dist2/fiori-fundamentals.min.css"
+```
+* `pkg-clean`, `pkg-icons`, `pkg-fonts` can be replaced by simple delete/copy cli tasks
