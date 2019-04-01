@@ -6,7 +6,7 @@
       * `darkSassTask`: this task doesn't ever seem to be called anywhere
       * `componentTask`: outputs individual css files from each scss component file, autoprefix and clean-css
       * `minifyTask`: creates minified versions of all css files
-      * `bannerTask`
+      * `bannerTask`: adds banner to all scss files
    * `pkg-less`
       * creates `less/fiori-fundamnentals.less` and `less/fiori-fundamnentals-ie11.less` from `scss/fiori-fundamnentals.less.scss` and `scss/fiori-fundamnentals-ie11.less.scss`, autoprefixes + cleans
       * replaces `calc(var(foo))` with `~"calc(var(foo))"`
@@ -42,3 +42,11 @@
 * `lessTask`
   * script to replace `calc(var(foo))` with `~"calc(var(foo)"`, + node-sass + autoprefixer task + clean task
 * `pkg-clean`, `pkg-icons`, `pkg-fonts` can be replaced by simple delete/copy cli tasks
+* `bannerTask` can be replaced with a script to add the following to all css files in dist:
+```
+/*!
+* Fiori Fundamentals v[version]
+* Copyright (c) [year] SAP SE or an SAP affiliate company.
+* Licensed under Apache License 2.0 (https://github.com/SAP/Fundamental/blob/master/LICENSE)
+*/
+```
