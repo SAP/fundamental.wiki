@@ -30,6 +30,7 @@
 ```
 "node-sass scss/components/ -o dist2/components/"
 ```
+
 * autprefixing replacement (needs to be edited to happen in all files, not just fiori-fundamentals, but for proof of concept):
 ```
 "css:autoprefix": "postcss --use autoprefixer -b 'last 2 versions' < dist2/fiori-fundamentals.css"
@@ -38,4 +39,6 @@
 ```
 "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/[foo].min.css"
 ```
+* `lessTask`
+  * script to replace `calc(var(foo))` with `~"calc(var(foo)"`, + node-sass + autoprefixer task + clean task
 * `pkg-clean`, `pkg-icons`, `pkg-fonts` can be replaced by simple delete/copy cli tasks
