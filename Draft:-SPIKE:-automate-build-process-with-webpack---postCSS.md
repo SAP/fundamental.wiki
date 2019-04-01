@@ -9,6 +9,7 @@
       * `bannerTask`
    * `pkg-less`
       * creates `less/fiori-fundamnentals.less` and `less/fiori-fundamnentals-ie11.less` from `scss/fiori-fundamnentals.less.scss` and `scss/fiori-fundamnentals-ie11.less.scss`, autoprefixes + cleans
+      * replaces `calc(var(foo))` with `~"calc(var(foo))"`
    * `pkg-fonts`: copies `scss/fonts` into `dist/fonts`
    * `pkg-icons`: copies `scss/icons` into `dist/icons`
    * `pkg-images`: minifies images using `gulp-imagemin` and copies to `dist/images`
