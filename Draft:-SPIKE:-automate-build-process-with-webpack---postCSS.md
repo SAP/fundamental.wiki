@@ -1,15 +1,17 @@
-## Needs to accomplish:
-1. build `fiori-fundamental.css` & `fiori-fundamentals.min.css`
-1. gulp tasks to replace:
+## gulp tasks to replace
    * `error-detection`
-   * `pkg-clean`
-      * deletes current `dist` folder
+   * `pkg-clean`: deletes current `dist` folder
    * `pkg-css`
       * `sassTask`: creates `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`, adds auto-prefixes and [cleans-css](https://github.com/jakubpawlowicz/clean-css)
-      * `darkSassTask`: this task doesn't actually seem to output anything
-   * 'pkg-fonts
-   * 'pkg-icons'
-   * 'pkg-images'
+      * `darkSassTask`: this task doesn't ever seem to be called anywhere
+      * `componentTask`: outputs individual css files from each scss component file, autoprefix and clean-css
+      * `minifyTask`: creates minified versions of all css files
+      * `bannerTask`
+   * `pkg-less`
+      * creates `less/fiori-fundamnentals.less` and `less/fiori-fundamnentals-ie11.less` from `scss/fiori-fundamnentals.less.scss` and `scss/fiori-fundamnentals-ie11.less.scss`, autoprefixes + cleans
+   * `pkg-fonts`: copies `scss/fonts` into `dist/fonts`
+   * `pkg-icons`: copies `scss/icons` into `dist/icons`
+   * `pkg-images`: minifies images using `gulp-imagemin` and copies to `dist/images`
 
 ## Webpack
 * working demo to make `fiori-fundamentals.css` file, but this seems like a lot of overhead for what can be a more direct task
