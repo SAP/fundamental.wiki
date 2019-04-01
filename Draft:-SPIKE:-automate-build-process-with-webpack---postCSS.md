@@ -18,16 +18,23 @@
 * webpack not really designed for not having `js`, needs additional `index.js` file and a lot of workarounds
 
 ## Rollup
+* Like webpack, this also seems over-engineered for the task needed.
 
-## Bootstrap (node-sass, postcss)
-* [node-sass](https://github.com/sass/node-sass)
-* postcss & postcss-cli
+## Bootstrap (node-sass, postcss, postcss-cli, clean-css-cli)
 * `sassTask` replacement: 
 ```
-"css:compile": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 scss/all.scss dist2/fiori-fundamentals.css",
+"node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 scss/all.scss dist2/fiori-fundamentals.css",
 ```
-* `minifyTask` + autprefixing replacement: 
+* `componentTask` + would need to modify to grab top level css files (like core.scss, component.scss, etc)
 ```
-"css:autoprefix": "postcss --use autoprefixer -b 'last 2 versions' < dist2/fiori-fundamentals.css | postcss --use cssnano > dist2/fiori-fundamentals.min.css"
+"node-sass scss/components/ -o dist2/components/"
+```
+* autprefixing replacement (needs to be edited to happen in all files, not just fiori-fundamentals, but for proof of concept):
+```
+"css:autoprefix": "postcss --use autoprefixer -b 'last 2 versions' < dist2/fiori-fundamentals.css"
+```
+* cleaning css + minifying: 
+```
+"cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/[foo].min.css"
 ```
 * `pkg-clean`, `pkg-icons`, `pkg-fonts` can be replaced by simple delete/copy cli tasks
