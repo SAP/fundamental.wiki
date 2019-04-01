@@ -33,7 +33,7 @@
 
 * autprefixing replacement (needs to be edited to happen in all files, not just fiori-fundamentals, but for proof of concept):
 ```
-"css:autoprefix": "postcss --use autoprefixer -b 'last 2 versions' < dist2/fiori-fundamentals.css"
+"postcss --use autoprefixer -b 'last 2 versions' < dist2/fiori-fundamentals.css"
 ```
 * cleaning css + minifying: 
 ```
