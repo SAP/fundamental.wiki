@@ -9,7 +9,7 @@ Assuming "foo" is the component, the following are created:
 * `test/templates/foo/component.njk` is Nunjucks macro with a basic constructor
 * `test/templates/foo/index.njk` imports above macro and data file to output the base component
 
-> Read more about the `test` framework and [Visual Testing](https://github.com/SAP/fundamental/wiki/Visual-Testing-(Simple-and-Automated))
+> Read more about the `test` framework and [Visual Testing](https://github.com/SAP/fundamental/wiki/Visual-Testing)
 
 Run `npm run start:playground`. Navigate to `localhost:3030/foo` to see the page.
 
