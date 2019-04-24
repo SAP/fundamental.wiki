@@ -4,8 +4,6 @@ The component test framework loads only `core.scss` and individual component `.s
 - Run `npm run start:playground`
 - Go to `localhost:3030`
 
-> Read about the `npx gulp create` task at [Contributing Components](https://github.com/SAP/fundamental/tree/master/ops#contributing-components) which can automatically generate the required component files.
-
 To get started add a new directory matching the component block with an `index.njk` file inside.
 
 ```
@@ -37,27 +35,10 @@ Start at `localhost:3030/pages`
 
 This area is to test compositions of components with layout and base UI elements.
 
-👍
-
 ## Testing
 If you need to visually test a component, follow these simple steps.
 
-### First time setting up?
-If you have never setup the project, you need to do a few things first.
-
-**Using macOS**
-- Install node from https://nodejs.org/en/
-- Install the [Github desktop application](https://desktop.github.com)
-- Choose "Clone a repository" and input URL `https://github.com/SAP/fundamental.git`
-- Change "Current Branch" to `master`
-- From the macOS menu bar, select "Repository > Open in Terminal"
-- Type `npm install`
-
-You now have all the dependencies you need to run the project.
-
 ### Testing a feature branch
-- In Github application, change "Current Branch" to the feature branch you are testing, e.g., `feature/999`
-- From the macOS menu bar, select "Repository > Open in Terminal"
 - Type `npm run start:playground`
 - Go to [localhost:3030](http://localhost:3030) to find the components you are testing
 
@@ -76,12 +57,12 @@ From the root of the project, execute `npm run test`.  This will compare compone
 
 #### Updating Automated Tests
 
-If you have visually changed a component and are happy that the changes are as desired, you need to run the following command to update the reference screenshots: `npm run test:update`
+If you have visually changed a component and are happy that the changes are as desired, you need to run the following command to update the reference screenshots: `npm run test:update` and `npm run test:approve`
 - **Note:** You will need to commit the updated reference screenshots as part of your PR
 
 #### Adding New Components to the Automation Framework
 
-To add new components, please add a new JS config file to the directory `test/visual-regression-tests/config/components/` with the new component details that youw ould like to be tested.  
+To add new components, please add a new JS config file to the directory `test/visual-regression-tests/config/components/` with the new component details that you would like to be tested.  
 
 There is default config in the file `test/visual-regression-tests/config/backstopConfig.js` which will get merged with the config for the component you have added.  You can therefore override any of the default config by just adding an entry for your component.  For example, `"selectorExpansion": false` is set for the default scenario, but you can override this for your component if needed to select everything on the page explicitly.
 
