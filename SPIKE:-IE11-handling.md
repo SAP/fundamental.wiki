@@ -5,6 +5,7 @@
    * `:focus-within` https://caniuse.com/#feat=css-focus-within
    * `::placeholder` https://caniuse.com/#feat=css-placeholder
    * CSS variables
+     * https://github.com/SAP/fundamental/issues/1244
    * grid (handle at later date)
       * "Autoprefixer can be used to translate modern CSS Grid syntax into IE 10 and IE 11 syntax, but this 
          polyfill will not work in 100% of cases. This is why it is disabled by default."
@@ -30,6 +31,8 @@ results in `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`
 
 
 ### PostCSS config changes
+* https://github.com/MadLittleMods/postcss-css-variables
+   * 
 
 ### Jekyll: handling IE11
 * find libraries for browser detection
