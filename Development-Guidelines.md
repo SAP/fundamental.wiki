@@ -3,7 +3,7 @@ The workflow to implement a new component or modify an existing component.
 
 ## Developer
 - Create a new branch `feature/ISSUE_NUMBER`
-- Develop component template and SASS as a standalone component
+- Develop component template and SASS as a standalone component. For new components, see [Creating a New Component](https://github.com/SAP/fundamental/wiki/Creating-a-New-Component)
 - Follow development guidelines around BEM structure and SASS
 - Test in multiple browsers with no CSS dependencies and with common libs like Bootstrap
 - Create PR to branch `master`
