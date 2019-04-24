@@ -16,7 +16,7 @@ The workflow to implement a new component or modify an existing component.
 - Assign for design review
 
 ## Design Reviewer
-- Thorough visual review in branch `feature/ISSUE_NUMBER`. See [`test/README`](https://github.com/SAP/techne/tree/v2.0/test#how-to-test-a-feature-branch) to get started.
+- Thorough visual review in branch `feature/ISSUE_NUMBER`. See [Visual Testing](https://github.com/SAP/fundamental/wiki/Visual-Testing-(Simple-and-Automated))(https://github.com/SAP/techne/tree/v2.0/test#how-to-test-a-feature-branch) to get started.
 > If approved continue ⤵︎, else send back to Developer ⤴︎
 
 ## Developer or Scrum Master
