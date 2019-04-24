@@ -75,4 +75,4 @@ In order for your component to be successfully merged into the backstop configur
 The automation is using `BackstopJS` as the test framework.  For details on how to add new tests please see [https://github.com/garris/BackstopJS](https://github.com/garris/BackstopJS).
 
 
-For more details see: [Test Component Guidelines](https://github.com/SAP/fundamental/wiki/Test-Component-Guidelines)
+For more details see: [Development Guidelines](https://github.com/SAP/fundamental/wiki/Development-Guidelines)
