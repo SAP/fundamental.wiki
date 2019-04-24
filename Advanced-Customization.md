@@ -36,8 +36,8 @@ Instead of using the compiled, full library, we want to import specific baseline
 **`src/scss/app.scss`**
 ```
 @import "settings";
-@import "node_modules/fundamental-ui/scss/core";
-@import "node_modules/fundamental-ui/scss/helpers";
+@import "node_modules/fiori-fundamentals/scss/core";
+@import "node_modules/fiori-fundamentals/scss/helpers";
 ```
 
 > Note: Helpers is optional here but when used classes will be output specific to your customizations. Like `.fd-has-color-action` and `.fd-has-font-family-header` will use your colors and fonts respectively.
@@ -52,9 +52,9 @@ In **your** custom `_settings.scss` file, import the default library settings (w
 ```
 //custom maps go here
 
-@import "node_modules/fundamental-ui/scss/core/functions";
-@import "node_modules/fundamental-ui/scss/core/mixins";
-@import "node_modules/fundamental-ui/scss/core/settings";
+@import "node_modules/fiori-fundamentals/scss/core/functions";
+@import "node_modules/fiori-fundamentals/scss/core/mixins";
+@import "node_modules/fiori-fundamentals/scss/core/settings";
 
 //variables go here
 ```
@@ -74,7 +74,7 @@ $fd-fonts: (
     code: #{"'Courier New'", monospace},
 );
 
-@import "node_modules/fundamental-ui/scss/core/settings";
+@import "node_modules/fiori-fundamentals/scss/core/settings";
 
 //variables go here
 $fd-background-color: #efefef;
@@ -93,8 +93,8 @@ With the above setup, you can access your custom variables and properties in com
 **`src/app/app.component.scss`**
 ```
 @import '../../scss/settings.scss';
-@import "node_modules/fundamental-ui/scss/core/functions";
-@import "node_modules/fundamental-ui/scss/core/mixins";
+@import "node_modules/fiori-fundamentals/scss/core/functions";
+@import "node_modules/fiori-fundamentals/scss/core/mixins";
 
 header {
   background-color: fd-color(background,3);
