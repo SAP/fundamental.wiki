@@ -28,11 +28,17 @@ results in `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`
 
 
 ### How are other well developed libraries handling ie11? material ui? bootstrap? 
-
+* materialui, bootstrap not using CSS variables
 
 ### PostCSS config changes
 * https://github.com/MadLittleMods/postcss-css-variables
-   * 
+   * removes variables from output CSS
+#### Steps needed
+   * remove unneeded `$fd-support-css-var-fallback` from SCSS files
+   * remove fundamentals-ie11 files 
+   * many missing colors need to be updated: 
+
+
 
 ### Jekyll: handling IE11
 * find libraries for browser detection
