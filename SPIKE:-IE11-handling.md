@@ -31,8 +31,23 @@ results in `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`
 * materialui, bootstrap not using CSS variables
 
 ### PostCSS config changes
-* https://github.com/MadLittleMods/postcss-css-variables
-   * removes variables from output CSS
+* [postcss-nested](https://github.com/postcss/postcss-nested)
+`'postcss-nested': {},`
+* [postcss-simple-vars](https://github.com/postcss/postcss-simple-vars)
+```
+'postcss-simple-vars': {
+            unknown: function (node, name, result) {
+                node.warn(result, 'Unknown variable ' + name);
+            },
+            keep: true
+        },
+```
+* [postcss-css-variables](https://github.com/MadLittleMods/postcss-css-variables): removes variables from output CSS
+```
+'postcss-css-variables': {
+    preserve: true
+ },
+```
 #### Steps needed
    * remove unneeded `$fd-support-css-var-fallback` from SCSS files
    * remove fundamentals-ie11 files 
@@ -42,6 +57,6 @@ results in `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`
 
 ### Jekyll: handling IE11
 * find libraries for browser detection
-
+* for now- replacing with ie11 fundamental-css
 ### How to advise consumers to handle IE11
 
