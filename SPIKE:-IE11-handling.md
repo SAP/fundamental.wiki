@@ -48,11 +48,18 @@ results in `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`
     preserve: true
  },
 ```
+* set parser to [postcss-scss](https://github.com/postcss/postcss-scss)
+* possibly use [postcss present env](https://github.com/csstools/postcss-preset-env)
+* possibly use [precss plugin](https://github.com/jonathantneal/precss)
+* Add linting plugins
+[doIUse](https://github.com/anandthakker/doiuse)
+
+
 #### Steps needed
    * remove unneeded `$fd-support-css-var-fallback` from SCSS files
    * remove fundamentals-ie11 files 
    * many missing colors need to be updated: 
-
+   * change `npm run style:compile` command, use node-sass inside of postcss as plugin _after_ some things are done
 
 
 ### Jekyll: handling IE11
