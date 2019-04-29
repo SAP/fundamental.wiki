@@ -60,6 +60,7 @@ results in `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`
    * remove fundamentals-ie11 files 
    * many missing colors need to be updated: 
    * change `npm run style:compile` command, use node-sass inside of postcss as plugin _after_ some things are done
+   * run `customscript.js` through babel, or rewrite to ES5
 
 
 ### Jekyll: handling IE11
