@@ -57,7 +57,7 @@ From the root of the project, execute `npm run test`.  This will compare compone
 
 #### Updating Automated Tests
 
-If you have visually changed a component and are happy that the changes are as desired, you need to run the following command to update the reference screenshots: `npm run test:update` and `npm run test:approve`
+If you have visually changed a component and are happy that the changes are as desired, you need to run the following command to update the reference screenshots: `npm run test:update`.`
 - **Note:** You will need to commit the updated reference screenshots as part of your PR
 
 #### Adding New Components to the Automation Framework
