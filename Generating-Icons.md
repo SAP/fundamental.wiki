@@ -1,3 +1,5 @@
+> NOTE: This is no longer valid.
+
 ## Icons Overview
 The icon font is generated using files in `icons/svgs`. Template files are included here to generate the SCSS and data files used by the library.
 
