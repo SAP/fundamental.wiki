@@ -1,4 +1,4 @@
-The SAP Fiori Fundamentals SASS source is provided so teams can take full advantage of the CSS toolkit used to build the library.
+The SAP Fundamental Styles SASS source is provided so teams can take full advantage of the CSS toolkit used to build the library.
 
 You can:
 - Modify globals like breakpoints, spacing, type, and colors
