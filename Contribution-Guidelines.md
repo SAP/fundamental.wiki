@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for considering contributing to SAP Fiori Fundamentals. It's people like you that make this such a great tool.
+Thank you for considering contributing to SAP Fundamental Styles. It's people like you that make this such a great tool.
 
 ## Did you find a bug?
 
@@ -53,7 +53,7 @@ Go to GitHub and [make a Pull Request](https://github.com/SAP/fundamental/pulls)
 
 In the subject of the pull request, use `feat:` to denote an enhancement, `fix:` to denote a bug fix, `chore:` for small configuration updates or `docs:` for documentation updates and briefly describe the bug fix or enhancement you are contributing.
 
-Assign the Review as `SAP/fiori-fundamentals`.
+Assign the Review as `SAP/fundamental-styles`.
 
 ## Merging a PR (maintainers only)
 
