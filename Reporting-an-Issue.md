@@ -86,7 +86,7 @@ A clear and concise description of what the bug is.
 
 > Is this issue related to a specific component?
 
-> What version of the Fiori Fundamentals are you using?
+> What version of Fundamental Styles are you using?
 
 > What offering/product do you work on? Any pressing ship or release dates we should be aware of?
 
@@ -124,7 +124,7 @@ Add any other context about the problem here.
 
 # FEATURE REQUEST
 
-#### If you have an idea on how we can improve the experience of using and learning about Fiori Fundamentals, we welcome your input. Be specific and include links and screenshots to help us understand your request.
+#### If you have an idea on how we can improve the experience of using and learning about Fundamental Styles, we welcome your input. Be specific and include links and screenshots to help us understand your request.
 
 <!-- Feel free to remove sections that aren't relevant.
 
@@ -145,7 +145,7 @@ A clear and concise description of what the problem is. Ex. I'm always frustrate
 
 > What browser are you working in?
 
-> What version of the Fiori Fundamentals are you using?
+> What version of Fundamental Styles are you using?
 
 > What offering/product do you work on? Any pressing ship or release dates we should be aware of?
 
